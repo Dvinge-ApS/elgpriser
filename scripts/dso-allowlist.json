@@ -1,0 +1,245 @@
+{
+  "_comment": [
+    "Nettarif C (household grid tariff) rows read from Energinet's DatahubPricelist. Keep this list identical to",
+    "GridCompany.all in Dvinge-ApS/elpris ios/Sources/ElprisCore/GridCompany.swift (gln and chargeTypeCodes).",
+    "A row is used only if its exact (GLN_Number, ChargeTypeCode) pair is listed here and ChargeType is D03:",
+    "codes are reused between companies (43100 is nettarif C at Laeso Elnet but Nettarif A lav at Elinord).",
+    "Several codes for one company are added together (Forsyning Elnet: lokal STR-NT-03 + regional STR-NT-02,",
+    "per its C-kunde tariff sheets 2026 and 2027). N1 and Konstant own several GLNs with identical tariffs and are",
+    "listed once, under their primary GLN."
+  ],
+  "schemaVersion": 1,
+  "gridCompanies": [
+    {
+      "gln": "5790000705689",
+      "name": "Radius Elnet",
+      "chargeTypeCodes": [
+        "DT_C_01"
+      ]
+    },
+    {
+      "gln": "5790001089030",
+      "name": "N1",
+      "chargeTypeCodes": [
+        "CD"
+      ]
+    },
+    {
+      "gln": "5790000705184",
+      "name": "Cerius",
+      "chargeTypeCodes": [
+        "30TR_C_ET"
+      ]
+    },
+    {
+      "gln": "5790000704842",
+      "name": "Konstant",
+      "chargeTypeCodes": [
+        "C_FBTNTR_B"
+      ]
+    },
+    {
+      "gln": "5790000610976",
+      "name": "Vores Elnet",
+      "chargeTypeCodes": [
+        "TNT1009"
+      ]
+    },
+    {
+      "gln": "5790000392261",
+      "name": "TREFOR El-net",
+      "chargeTypeCodes": [
+        "C"
+      ]
+    },
+    {
+      "gln": "5790000610099",
+      "name": "Dinel",
+      "chargeTypeCodes": [
+        "TCL<100_02"
+      ]
+    },
+    {
+      "gln": "5790000610877",
+      "name": "Nord Energi Net",
+      "chargeTypeCodes": [
+        "TAC"
+      ]
+    },
+    {
+      "gln": "5790000681358",
+      "name": "Netselskabet Elværk",
+      "chargeTypeCodes": [
+        "5NCFF"
+      ]
+    },
+    {
+      "gln": "5790000392551",
+      "name": "FLOW Elnet",
+      "chargeTypeCodes": [
+        "FE1 NT-01"
+      ]
+    },
+    {
+      "gln": "5790000395620",
+      "name": "NOE Net",
+      "chargeTypeCodes": [
+        "30030"
+      ]
+    },
+    {
+      "gln": "5790000681327",
+      "name": "RAH Net",
+      "chargeTypeCodes": [
+        "RAH-C"
+      ]
+    },
+    {
+      "gln": "5790000706686",
+      "name": "TREFOR El-net Øst",
+      "chargeTypeCodes": [
+        "46"
+      ]
+    },
+    {
+      "gln": "5790001100520",
+      "name": "Elnet Midt",
+      "chargeTypeCodes": [
+        "T3001"
+      ]
+    },
+    {
+      "gln": "5790001095277",
+      "name": "Elinord",
+      "chargeTypeCodes": [
+        "43300"
+      ]
+    },
+    {
+      "gln": "5790001090111",
+      "name": "L-Net",
+      "chargeTypeCodes": [
+        "3000"
+      ]
+    },
+    {
+      "gln": "5790000836239",
+      "name": "Elektrus",
+      "chargeTypeCodes": [
+        "6000091"
+      ]
+    },
+    {
+      "gln": "5790001089375",
+      "name": "Zeanet",
+      "chargeTypeCodes": [
+        "43110"
+      ]
+    },
+    {
+      "gln": "5790001088217",
+      "name": "Veksel",
+      "chargeTypeCodes": [
+        "NT-01"
+      ]
+    },
+    {
+      "gln": "5790000836727",
+      "name": "Ravdex",
+      "chargeTypeCodes": [
+        "NT-C"
+      ]
+    },
+    {
+      "gln": "5790001089023",
+      "name": "Midtfyns Elforsyning",
+      "chargeTypeCodes": [
+        "TNT15000"
+      ]
+    },
+    {
+      "gln": "5790001088309",
+      "name": "Forsyning Elnet",
+      "chargeTypeCodes": [
+        "STR-NT-03",
+        "STR-NT-02"
+      ]
+    },
+    {
+      "gln": "5790000682102",
+      "name": "Ikast El Net",
+      "chargeTypeCodes": [
+        "IEV-NT-01"
+      ]
+    },
+    {
+      "gln": "5790000681105",
+      "name": "Grindsted Elnet",
+      "chargeTypeCodes": [
+        "GEV-NT-01"
+      ]
+    },
+    {
+      "gln": "5790001095239",
+      "name": "Kimbrer Elnet",
+      "chargeTypeCodes": [
+        "C-Tarif"
+      ]
+    },
+    {
+      "gln": "5790001090166",
+      "name": "Hammel Elforsyning Net",
+      "chargeTypeCodes": [
+        "C-Tarif"
+      ]
+    },
+    {
+      "gln": "5790000706419",
+      "name": "Tarm Elværk Net",
+      "chargeTypeCodes": [
+        "TEV-NT-01T"
+      ]
+    },
+    {
+      "gln": "5790000610839",
+      "name": "Hurup Elværk Net",
+      "chargeTypeCodes": [
+        "HEV-NT-01T"
+      ]
+    },
+    {
+      "gln": "5790001095444",
+      "name": "Sunds Net",
+      "chargeTypeCodes": [
+        "SEF-NT-05"
+      ]
+    },
+    {
+      "gln": "5790001095451",
+      "name": "Aal El-Net",
+      "chargeTypeCodes": [
+        "AAL-NT-05"
+      ]
+    },
+    {
+      "gln": "5790001103460",
+      "name": "Læsø Elnet",
+      "chargeTypeCodes": [
+        "43100"
+      ]
+    },
+    {
+      "gln": "5790001095376",
+      "name": "Hjerting Transformatorforening",
+      "chargeTypeCodes": [
+        "C-Tarif"
+      ]
+    }
+  ],
+  "excludedGLNs": [
+    {
+      "gln": "5799994000107",
+      "why": "DataHub test actor \"Sanity\", not a real grid company"
+    }
+  ]
+}
