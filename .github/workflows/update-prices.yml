@@ -1,0 +1,49 @@
+# Publishes prices/latest.json (DK1 + DK2 day-ahead spot prices, today and tomorrow, from Energinet's DayAheadPrices).
+# Free: GitHub-hosted runner, Python standard library, the default token. No secrets.
+# The script makes no request when the file already has today and tomorrow, so most runs cost Energinet nothing:
+# in practice one call after midnight and one or two once tomorrow's prices are out (~13:00 Danish time).
+name: Update prices
+
+on:
+  schedule:
+    # After Danish midnight: 22:05 UTC = 00:05 summer time, 23:05 UTC = 00:05 winter time (the other run is a no-op).
+    - cron: "5 22,23 * * *"
+    # Tomorrow's prices land around 13:00 Danish time = 11:00 UTC (summer) / 12:00 UTC (winter).
+    - cron: "5,15,30 11,12,13 * * *"
+    # Late catch-up when publication is delayed or a scheduled run was skipped (GitHub drops some under load).
+    - cron: "5 15,18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# One publisher at a time; shared with update-tariffs.yml, which commits to the same branch.
+concurrency:
+  group: publish-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Unit tests
+        run: python3 -m unittest discover -s scripts -v
+
+      - name: Fetch and validate prices
+        run: python3 scripts/fetch_prices.py
+
+      - name: Commit if the prices changed
+        run: |
+          if git diff --quiet -- prices/ && [ -z "$(git ls-files --others --exclude-standard prices/)" ]; then
+            echo "Prices unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add prices/latest.json
+          git commit -m "Update spot prices from Energinet DayAheadPrices"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

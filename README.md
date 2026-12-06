@@ -10,14 +10,22 @@ These URLs are listed in App Store Connect and in the app; keep them stable.
 
 ## Data files
 
+- https://dvinge-aps.github.io/elgpriser/prices/latest.json – day-ahead spot prices for DK1 and DK2, today and
+  (from ~13:00 Danish time) tomorrow, in 15-minute rows, DKK and EUR per MWh excl. VAT and tariffs. The `records`
+  are Energinet's `DayAheadPrices` rows unchanged (`TimeUTC`, `TimeDK`, `PriceArea`, `DayAheadPriceEUR`,
+  `DayAheadPriceDKK`), sorted by `TimeUTC` then `PriceArea`, next to `schemaVersion` 1, `dataset`, `source` and
+  `fetchedAt`. Updated by `.github/workflows/update-prices.yml` after Danish midnight and around 13:00; the script
+  makes no request when the file already has today and tomorrow. Today must be complete (92/96/100 quarters for
+  both areas) and every price plausible, or the job fails and the last good file stays; tomorrow appears only when
+  it is complete. Committed only when a price changes.
 - https://dvinge-aps.github.io/elgpriser/tariffs/latest.json – household grid tariffs (nettarif C, kr/kWh excl.
   VAT, Danish local hours 0–23) for the 32 Danish grid companies in `scripts/dso-allowlist.json`, in the app's
   `TariffSnapshot` format (`schemaVersion` 1). Updated daily at 08:35 UTC by `.github/workflows/update-tariffs.yml`
   with one request to Energinet's `DatahubPricelist`; committed only when a tariff changes. If any company lacks a
   tariff for today or a value looks wrong, the job fails and the last good file stays.
 
-Run locally (standard library only): `python3 -m unittest discover -s scripts` and `python3 scripts/fetch_tariffs.py`
-(Energinet allows one request per minute). Keep `scripts/dso-allowlist.json` identical to `GridCompany.all` in the
+Run locally (standard library only): `python3 -m unittest discover -s scripts`, `python3 scripts/fetch_prices.py`
+and `python3 scripts/fetch_tariffs.py` (Energinet allows one request per minute). Keep `scripts/dso-allowlist.json` identical to `GridCompany.all` in the
 app (`ios/Sources/ElprisCore/GridCompany.swift`).
 
 Data: Energinet, Energi Data Service (CC BY 4.0).
