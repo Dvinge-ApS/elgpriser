@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
-"""Publish Danish household grid tariffs (nettarif C) as a static file: tariffs/latest.json.
+"""Publish Danish household grid tariffs (nettarif C), Energinet's tariffs and elafgift as a static file:
+tariffs/latest.json.
 
 Reads Energinet's DatahubPricelist (https://www.energidataservice.dk, CC BY 4.0) in ONE filtered request, keeps
-only the curated (GLN_Number, ChargeTypeCode) pairs in scripts/dso-allowlist.json, and writes the exact JSON the
-Elgpriser app decodes as `TariffSnapshot` (Dvinge-ApS/elpris, ios/Sources/ElprisCore/TariffSchedule.swift).
+only the curated (GLN_Number, ChargeTypeCode) pairs in scripts/dso-allowlist.json (the grid companies, plus
+Energinet's 40000 + 41000 and EA-001 under "nationalCharges"), and writes the exact JSON the Elgpriser app decodes
+as `TariffSnapshot` (Dvinge-ApS/elpris, ios/Sources/ElprisCore/TariffSchedule.swift).
 
-Never overwrites good data with bad: if any company lacks a tariff for today, or any value is implausible, it exits
+Never overwrites good data with bad: if any company, Energinet's tariffs or elafgift lack a rate for today, or any
+value is implausible, it exits
 non-zero and leaves the existing file untouched. If only `fetchedAt` would change, the file is left alone so the
 Git history only records real tariff changes.
 
@@ -62,7 +65,23 @@ def load_allowlist(path: Path = ALLOWLIST) -> dict:
         raise ValidationError("allowlist both includes and excludes a GLN")
     if any(not c["chargeTypeCodes"] for c in companies):
         raise ValidationError("allowlist entry without chargeTypeCodes")
+    national = doc.get("nationalCharges")
+    if national is not None:
+        if national["gln"] in glns:
+            raise ValidationError("nationalCharges GLN is also a grid company")
+        if not national["energinetTariffCodes"] or not national["electricityTaxCode"]:
+            raise ValidationError("nationalCharges without codes")
     return doc
+
+
+def national_pairs(allowlist: dict) -> dict[str, list[tuple[str, str]]]:
+    """Energinet's (GLN, code) pairs: {"energinetTariffs": [40000, 41000], "electricityTax": [EA-001]}."""
+    national = allowlist.get("nationalCharges")
+    if national is None:
+        return {}
+    gln = national["gln"]
+    return {"energinetTariffs": [(gln, code) for code in national["energinetTariffCodes"]],
+            "electricityTax": [(gln, national["electricityTaxCode"])]}
 
 
 def allowed_pairs(allowlist: dict) -> set[tuple[str, str]]:
@@ -73,8 +92,10 @@ def request_url(allowlist: dict) -> str:
     """One filtered GET. No `start`: a short window (-P6M, -P12M) drops long-running flat tariffs such as Læsø's
     (ValidFrom 2025-01-01). Filtering on the codes too only shrinks the response; rows are still matched by exact
     (GLN, code) pair below, because codes are reused between companies."""
-    glns = sorted(c["gln"] for c in allowlist["gridCompanies"])
-    codes = sorted({code for c in allowlist["gridCompanies"] for code in c["chargeTypeCodes"]})
+    national = [pair for pairs in national_pairs(allowlist).values() for pair in pairs]
+    glns = sorted({c["gln"] for c in allowlist["gridCompanies"]} | {gln for gln, _ in national})
+    codes = sorted({code for c in allowlist["gridCompanies"] for code in c["chargeTypeCodes"]}
+                   | {code for _, code in national})
     filt = {"ChargeType": ["D03"], "GLN_Number": glns, "ChargeTypeCode": codes}
     query = urllib.parse.urlencode({"filter": json.dumps(filt, separators=(",", ":")), "limit": "0"})
     return f"{API_URL}?{query}"
@@ -214,6 +235,38 @@ def build_schedules(records: list[dict], allowlist: dict, today: dt.date) -> dic
     return result
 
 
+def build_national(records: list[dict], allowlist: dict, today: dt.date) -> dict[str, list[dict]]:
+    """Energinet's tariffs (40000 + 41000, added and split where either changes) and elafgift (EA-001), active
+    today or later, sorted by start: {"energinetTariffs": [...], "electricityTax": [...]}, each schedule with one
+    `rate`. Only exact (GLN, code) pairs with ChargeType D03 and a flat row (Price1 alone, as "P1D" rows come)
+    count; ChargeOwner (null for Energinet) and VATClass are not read. Two different rows for one period abort."""
+    result: dict[str, list[dict]] = {}
+    for key, pairs in national_pairs(allowlist).items():
+        components = []
+        for pair in pairs:
+            found: list[dict] = []
+            for record in records:
+                if record.get("ChargeType") != "D03" or (record.get("GLN_Number"), record.get("ChargeTypeCode")) != pair:
+                    continue
+                if any(record.get(f"Price{h}") is not None for h in range(2, 25)):
+                    continue  # not a flat row
+                schedule = row_schedule(record)
+                if schedule is None or (schedule["validTo"] is not None and schedule["validTo"] <= today):
+                    continue
+                same = [s for s in found if (s["validFrom"], s["validTo"]) == (schedule["validFrom"], schedule["validTo"])]
+                if any(s["hourly"] == schedule["hourly"] for s in same):
+                    continue
+                if same:
+                    raise ValidationError(f"{pair[0]}/{pair[1]}: two different rows for {schedule['validFrom']}–"
+                                          f"{schedule['validTo']}")
+                found.append(schedule)
+            components.append(found)
+        schedules = add_components(components) if all(components) else []
+        result[key] = [{"validFrom": s["validFrom"], "validTo": s["validTo"], "rate": s["hourly"][0]}
+                       for s in sorted(schedules, key=lambda s: s["validFrom"])]
+    return result
+
+
 # --- Validation and output -------------------------------------------------------------------------------------
 
 
@@ -238,9 +291,34 @@ def validate(schedules: dict[str, list[dict]], allowlist: dict, today: dt.date) 
         raise ValidationError("; ".join(problems))
 
 
-def snapshot(schedules: dict[str, list[dict]], fetched_at: str) -> dict:
-    """The `TariffSnapshot` JSON. `dayType` is omitted (= all days), as the app encodes it."""
-    return {
+def validate_national(national: dict[str, list[dict]], allowlist: dict, today: dt.date) -> None:
+    """Energinet's tariffs and elafgift must both have a plausible rate for today."""
+    problems = []
+    for key in national_pairs(allowlist):
+        own = national.get(key, [])
+        if not any(covers(s, today) for s in own):
+            problems.append(f"no {key} for {today}")
+        for s in own:
+            try:
+                check_rate(s["rate"], f"{key} from {s['validFrom']}")
+            except ValidationError as e:
+                problems.append(str(e))
+    if problems:
+        raise ValidationError("; ".join(problems))
+
+
+def flat_rates(items: list[dict]) -> list[dict]:
+    """`FlatRateSchedule` JSON: {validFrom, validTo (omitted when open-ended), rateExclVAT}."""
+    return [{"validFrom": s["validFrom"].isoformat(),
+             **({"validTo": s["validTo"].isoformat()} if s["validTo"] is not None else {}),
+             "rateExclVAT": s["rate"]}
+            for s in items]
+
+
+def snapshot(schedules: dict[str, list[dict]], fetched_at: str, national: dict[str, list[dict]] | None = None) -> dict:
+    """The `TariffSnapshot` JSON. `dayType` is omitted (= all days), as the app encodes it. `energinetTariffs` and
+    `electricityTax` are optional in the app, so older app builds keep decoding the file."""
+    doc = {
         "schemaVersion": SCHEMA_VERSION,
         "source": SOURCE,
         "fetchedAt": fetched_at,
@@ -254,6 +332,13 @@ def snapshot(schedules: dict[str, list[dict]], fetched_at: str) -> dict:
             for gln, items in sorted(schedules.items())
         },
     }
+    for key, items in (national or {}).items():
+        doc[key] = flat_rates(items)
+    return doc
+
+
+# Everything but `fetchedAt`: a change in any of these is a real change and is published.
+COMPARED_KEYS = ("schemaVersion", "source", "schedulesByGLN", "energinetTariffs", "electricityTax")
 
 
 def write_if_changed(path: Path, new: dict) -> bool:
@@ -262,7 +347,7 @@ def write_if_changed(path: Path, new: dict) -> bool:
         old = json.loads(path.read_text(encoding="utf-8"))
     except (FileNotFoundError, json.JSONDecodeError):
         old = None
-    if old is not None and all(old.get(k) == new[k] for k in ("schemaVersion", "source", "schedulesByGLN")):
+    if old is not None and all(old.get(k) == new.get(k) for k in COMPARED_KEYS):
         return False
     path.parent.mkdir(parents=True, exist_ok=True)
     fd, tmp = tempfile.mkstemp(dir=path.parent, suffix=".tmp")
@@ -290,13 +375,17 @@ def main(argv: list[str] | None = None) -> int:
         records = json.loads(raw)["records"]
         schedules = build_schedules(records, allowlist, today)
         validate(schedules, allowlist, today)
+        national = build_national(records, allowlist, today)
+        validate_national(national, allowlist, today)
     except (ValidationError, RuntimeError, KeyError, ValueError) as e:
         print(f"Not published, {args.output} left as it was: {e}", file=sys.stderr)
         return 1
     fetched_at = now.replace(microsecond=0).strftime("%Y-%m-%dT%H:%M:%SZ")
-    changed = write_if_changed(args.output, snapshot(schedules, fetched_at))
+    changed = write_if_changed(args.output, snapshot(schedules, fetched_at, national))
     count = sum(len(v) for v in schedules.values())
-    print(f"{len(records)} rows read, {len(schedules)} companies, {count} schedules from {today}: "
+    print(f"{len(records)} rows read, {len(schedules)} companies, {count} schedules, "
+          f"{len(national.get('energinetTariffs', []))} Energinet and {len(national.get('electricityTax', []))} "
+          f"elafgift periods from {today}: "
           f"{'updated' if changed else 'unchanged'} {args.output}")
     return 0
 
