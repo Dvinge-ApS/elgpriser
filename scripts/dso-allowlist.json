@@ -9,6 +9,21 @@
     "listed once, under their primary GLN."
   ],
   "schemaVersion": 1,
+  "nationalCharges": {
+    "_comment": [
+      "Energinet's own per-kWh charges, paid by every household on top of the nettarif: transmissions nettarif",
+      "(40000) + systemtarif (41000), added together, and elafgift for households (EA-001). Rows are flat (P1D,",
+      "Price1 only) and have ChargeOwner null. Kept apart from gridCompanies so schedulesByGLN stays DSO-only. Every",
+      "other Energinet code is dropped: 40021/40023 net loss, EA-002 (elvarme), EA-003 (negative), EA-004..009,",
+      "TrEA-001, and the 41004 subscription (D01)."
+    ],
+    "gln": "5790000432752",
+    "energinetTariffCodes": [
+      "40000",
+      "41000"
+    ],
+    "electricityTaxCode": "EA-001"
+  },
   "gridCompanies": [
     {
       "gln": "5790000705689",

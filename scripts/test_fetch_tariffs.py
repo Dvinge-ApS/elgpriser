@@ -17,6 +17,7 @@ TODAY = dt.date(2026, 12, 6)
 ALLOWLIST = ft.load_allowlist()
 LAESO, ELINORD, FORSYNING, TREFOR = "5790001103460", "5790001095277", "5790001088309", "5790000392261"
 SANITY = "5799994000107"
+ENERGINET = "5790000432752"
 
 
 def row(gln, code, valid_from, valid_to, prices, charge_type="D03"):
@@ -26,15 +27,42 @@ def row(gln, code, valid_from, valid_to, prices, charge_type="D03"):
     r = {"ChargeOwner": None, "GLN_Number": gln, "ChargeType": charge_type, "ChargeTypeCode": code,
          "Note": "Nettarif C", "Description": "Nettarif C", "ValidFrom": f"{valid_from}T00:00:00",
          "ValidTo": f"{valid_to}T00:00:00" if valid_to else None, "VATClass": "D02",
-         "TransparentInvoicing": 1, "TaxIndicator": 0, "ResolutionDuration": "PT1H"}
+         "TransparentInvoicing": 1, "TaxIndicator": 0,
+         "ResolutionDuration": "P1D" if all(p is None for p in prices[1:]) else "PT1H"}
     r.update({f"Price{h}": prices[h - 1] for h in range(1, 25)})
     return r
 
 
+def national_records():
+    """Energinet's live rows for 2026 and 2027 (DatahubPricelist, 2026-12-07): flat P1D, ChargeOwner null."""
+    return [
+        row(ENERGINET, "40000", "2026-01-01", "2027-01-01", 0.043),
+        row(ENERGINET, "40000", "2027-01-01", "2028-01-01", 0.056),
+        row(ENERGINET, "41000", "2026-01-01", "2027-01-01", 0.072),
+        row(ENERGINET, "41000", "2027-01-01", "2028-01-01", 0.049),
+        row(ENERGINET, "EA-001", "2026-01-01", "2028-01-01", 0.008),
+    ]
+
+
+def rejected_national_records():
+    """Energinet rows that are not the household's per-kWh charges, as DatahubPricelist sends them."""
+    net_loss = [0.021779] * 24
+    return [
+        row(ENERGINET, "EA-002", "2021-01-01", "2028-01-01", 0.008),
+        row(ENERGINET, "EA-003", "2021-01-01", "2028-01-01", -0.008),
+        row(ENERGINET, "EA-004", "2015-01-01", "2028-01-01", 0.0),
+        row(ENERGINET, "EA-007", "2015-01-01", "2028-01-01", 0.0),
+        row(ENERGINET, "TrEA-001", "2026-01-01", "2028-01-01", 0.008),
+        row(ENERGINET, "41004", "2026-01-01", "2027-01-01", 15.583333, charge_type="D01"),
+        row(ENERGINET, "40021", "2026-12-06", "2027-01-01", net_loss),
+        row(ENERGINET, "40023", "2026-12-06", "2027-01-01", net_loss),
+    ]
+
+
 def complete_records(rate=0.2):
-    """A valid row covering TODAY for every curated company and charge type code."""
+    """A valid row covering TODAY for every curated company and charge type code, plus Energinet's charges."""
     return [row(c["gln"], code, "2026-10-01", "2027-01-01", rate)
-            for c in ALLOWLIST["gridCompanies"] for code in c["chargeTypeCodes"]]
+            for c in ALLOWLIST["gridCompanies"] for code in c["chargeTypeCodes"]] + national_records()
 
 
 def run(records, output: Path):
@@ -58,7 +86,16 @@ class AllowlistTests(unittest.TestCase):
         query = dict(p.split("=", 1) for p in url.split("?", 1)[1].split("&"))
         filt = json.loads(ft.urllib.parse.unquote_plus(query["filter"]))
         self.assertEqual(filt["ChargeType"], ["D03"])
-        self.assertEqual(len(filt["GLN_Number"]), 32)
+        self.assertEqual(len(filt["GLN_Number"]), 33)
+        self.assertIn(ENERGINET, filt["GLN_Number"])
+        self.assertLessEqual({"40000", "41000", "EA-001"}, set(filt["ChargeTypeCode"]))
+        self.assertFalse({"EA-002", "EA-003", "40021", "40023", "TrEA-001"} & set(filt["ChargeTypeCode"]))
+
+    def test_energinet_is_not_a_grid_company(self):
+        self.assertNotIn(ENERGINET, {c["gln"] for c in ALLOWLIST["gridCompanies"]})
+        self.assertEqual(ft.national_pairs(ALLOWLIST), {
+            "energinetTariffs": [(ENERGINET, "40000"), (ENERGINET, "41000")],
+            "electricityTax": [(ENERGINET, "EA-001")]})
 
 
 class ScheduleTests(unittest.TestCase):
@@ -149,6 +186,52 @@ class ScheduleTests(unittest.TestCase):
                 self.build([row(TREFOR, "C", "2026-10-01", None, bad)])
 
 
+class NationalChargeTests(unittest.TestCase):
+    def build(self, records, today=TODAY):
+        return ft.build_national(records, ALLOWLIST, today)
+
+    def test_energinet_tariffs_are_40000_plus_41000_per_year(self):
+        out = self.build(national_records())
+        got = [(str(s["validFrom"]), str(s["validTo"]), s["rate"]) for s in out["energinetTariffs"]]
+        self.assertEqual(got, [("2026-01-01", "2027-01-01", 0.115), ("2027-01-01", "2028-01-01", 0.105)])
+
+    def test_elafgift_reads_the_p1d_row_with_charge_owner_null(self):
+        records = national_records()
+        ea = [r for r in records if r["ChargeTypeCode"] == "EA-001"][0]
+        self.assertIsNone(ea["ChargeOwner"])
+        self.assertEqual(ea["ResolutionDuration"], "P1D")
+        out = self.build(records)
+        self.assertEqual([(str(s["validFrom"]), str(s["validTo"]), s["rate"]) for s in out["electricityTax"]],
+                         [("2026-01-01", "2028-01-01", 0.008)])
+
+    def test_other_energinet_codes_are_rejected(self):
+        out = self.build(rejected_national_records())
+        self.assertEqual(out, {"energinetTariffs": [], "electricityTax": []})
+        # Mixed with the real rows, nothing changes (EA-003's -0.008 never cancels EA-001).
+        self.assertEqual(self.build(national_records() + rejected_national_records()), self.build(national_records()))
+        # And none of them become a grid company.
+        self.assertEqual(ft.build_schedules(rejected_national_records(), ALLOWLIST, TODAY), {})
+
+    def test_hourly_rows_are_not_flat_rates(self):
+        self.assertEqual(self.build([row(ENERGINET, "EA-001", "2026-01-01", "2028-01-01", [0.008] * 24)]),
+                         {"energinetTariffs": [], "electricityTax": []})
+
+    def test_one_tariff_missing_means_no_energinet_tariff(self):
+        out = self.build([r for r in national_records() if r["ChargeTypeCode"] != "41000"])
+        self.assertEqual(out["energinetTariffs"], [])
+        self.assertEqual(len(out["electricityTax"]), 1)
+
+    def test_ended_periods_are_dropped(self):
+        out = self.build(national_records() + [row(ENERGINET, "EA-001", "2025-01-01", "2026-01-01", 0.72)],
+                         today=dt.date(2027, 1, 1))
+        self.assertEqual([s["rate"] for s in out["energinetTariffs"]], [0.105])
+        self.assertEqual([s["rate"] for s in out["electricityTax"]], [0.008])
+
+    def test_two_different_rows_for_one_period_abort(self):
+        with self.assertRaises(ft.ValidationError):
+            self.build(national_records() + [row(ENERGINET, "EA-001", "2026-01-01", "2028-01-01", 0.009)])
+
+
 class PublishTests(unittest.TestCase):
     def setUp(self):
         self.dir = tempfile.TemporaryDirectory()
@@ -161,7 +244,14 @@ class PublishTests(unittest.TestCase):
         records = complete_records() + [row(TREFOR, "C", "2027-01-01", "2027-04-01", [0.2] * 3 + [0.07] * 3 + [0.2] * 18)]
         self.assertEqual(run(records, self.output), 0)
         doc = json.loads(self.output.read_text())
-        self.assertEqual(list(doc), ["schemaVersion", "source", "fetchedAt", "schedulesByGLN"])
+        self.assertEqual(list(doc), ["schemaVersion", "source", "fetchedAt", "schedulesByGLN", "energinetTariffs",
+                                     "electricityTax"])
+        self.assertNotIn(ENERGINET, doc["schedulesByGLN"])
+        self.assertEqual(doc["energinetTariffs"], [
+            {"validFrom": "2026-01-01", "validTo": "2027-01-01", "rateExclVAT": 0.115},
+            {"validFrom": "2027-01-01", "validTo": "2028-01-01", "rateExclVAT": 0.105}])
+        self.assertEqual(doc["electricityTax"], [{"validFrom": "2026-01-01", "validTo": "2028-01-01",
+                                                  "rateExclVAT": 0.008}])
         self.assertEqual(doc["schemaVersion"], 1)
         self.assertEqual(doc["source"], "Kilde: Energinet (www.energidataservice.dk)")
         dt.datetime.strptime(doc["fetchedAt"], "%Y-%m-%dT%H:%M:%SZ")
@@ -201,6 +291,39 @@ class PublishTests(unittest.TestCase):
         records = complete_records() + [row(TREFOR, "C", "2027-01-01", None, 50.0)]
         self.assertEqual(run(records, self.output), 1)
         self.assertEqual(self.output.read_text(), "good data\n")
+
+    def test_missing_elafgift_or_energinet_tariff_aborts_without_overwriting(self):
+        self.output.parent.mkdir(parents=True)
+        self.output.write_text("good data\n")
+        for code in ("EA-001", "40000", "41000"):
+            with self.subTest(code=code):
+                records = [r for r in complete_records() if r["ChargeTypeCode"] != code]
+                self.assertEqual(run(records, self.output), 1)
+                self.assertEqual(self.output.read_text(), "good data\n")
+
+    def test_a_change_in_only_the_national_charges_is_published(self):
+        self.assertEqual(run(complete_records(), self.output), 0)
+        doc = json.loads(self.output.read_text())
+        doc["fetchedAt"] = "2000-01-01T00:00:00Z"
+        self.output.write_text(json.dumps(doc))
+        # 2028: elafgift snaps back; the grid companies' rows are the same as before.
+        records = complete_records() + [row(ENERGINET, "EA-001", "2028-01-01", None, 0.72)]
+        self.assertEqual(run(records, self.output), 0)
+        doc = json.loads(self.output.read_text())
+        self.assertNotEqual(doc["fetchedAt"], "2000-01-01T00:00:00Z")
+        self.assertEqual(doc["electricityTax"][-1], {"validFrom": "2028-01-01", "rateExclVAT": 0.72})
+
+    def test_write_if_changed_compares_the_national_charges(self):
+        base = ft.snapshot({}, "2026-12-07T08:35:00Z", {"energinetTariffs": [], "electricityTax": []})
+        self.assertTrue(ft.write_if_changed(self.output, base))
+        self.assertFalse(ft.write_if_changed(self.output, dict(base, fetchedAt="2026-12-08T08:35:00Z")))
+        for key in ("energinetTariffs", "electricityTax"):
+            changed = dict(base, **{key: [{"validFrom": "2027-01-01", "rateExclVAT": 0.1}]})
+            self.assertTrue(ft.write_if_changed(self.output, changed), key)
+        # An old file without the keys is rewritten once they exist.
+        legacy = {k: v for k, v in base.items() if k not in ("energinetTariffs", "electricityTax")}
+        self.output.write_text(json.dumps(legacy))
+        self.assertTrue(ft.write_if_changed(self.output, base))
 
     def test_unchanged_tariffs_leave_the_file_alone(self):
         self.assertEqual(run(complete_records(), self.output), 0)
