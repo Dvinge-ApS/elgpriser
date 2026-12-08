@@ -25,9 +25,25 @@ These URLs are listed in App Store Connect and in the app; keep them stable.
   a list of `{validFrom, validTo, rateExclVAT}`. Updated daily at 08:35 UTC by `.github/workflows/update-tariffs.yml`
   with one request to Energinet's `DatahubPricelist`; committed only when a tariff changes. If any company, Energinet's
   tariffs or elafgift lack a rate for today or a value looks wrong, the job fails and the last good file stays.
+- https://dvinge-aps.github.io/elgpriser/suppliers/latest.json – electricity suppliers' household variable spot
+  products and their tillæg, from elpris.dk (Forsyningstilsynet's price portal, where every elhandler must report
+  its products). Only `private1` products of type "Variabel" whose price periods follow the spot price and leave the
+  nettarif out. `schemaVersion` 1, `source`, `fetchedAt`, `suppliers: [{id, name, products: [{id, name, lastUpdate,
+  allGridCompanies, gridCompanyGLNs (only when not all), schedules: [{validFrom, validTo (exclusive, omitted when
+  open-ended), dayType (omitted = all days; else weekday/weekend), hourlyExclVAT (24 × kr/kWh excl. VAT, Danish
+  local hours 0–23), subscriptionExclVAT (kr/md. excl. VAT)}]}]}]`. elpris.dk's amounts are excl. moms (øre/kWh and
+  kr/md.); its `validTo` is a period's last day. Household tier only (`volumeFrom` 0). A period with any hour
+  outside 0–1 kr/kWh, missing or ambiguous is dropped. A product's `id` is unique per grid company: when its periods
+  differ between grid companies (EWII in DK1 and DK2) it appears once per version, with disjoint GLNs. Supplier
+  names are cleaned for display (`NorlysEnergiA/S` → `Norlys`). Grid areas map to the grid companies through
+  `scripts/grid-area-map.json` (34 areas → the 32 GLNs). Updated daily at 06:15 UTC by
+  `.github/workflows/update-suppliers.yml` with 35 sequential requests; committed only when a product changes. Too
+  few suppliers (< 20) or products (< 50) for today, a grid company with no product, or an implausible value → the
+  job fails and the last good file stays.
 
-Run locally (standard library only): `python3 -m unittest discover -s scripts`, `python3 scripts/fetch_prices.py`
-and `python3 scripts/fetch_tariffs.py` (Energinet allows one request per minute). Keep `scripts/dso-allowlist.json` identical to `GridCompany.all` in the
-app (`ios/Sources/ElprisCore/GridCompany.swift`).
+Run locally (standard library only): `python3 -m unittest discover -s scripts`, `python3 scripts/fetch_prices.py`,
+`python3 scripts/fetch_tariffs.py` (Energinet allows one request per minute) and `python3 scripts/fetch_suppliers.py`
+(`--input-dir <dir>` reads saved `static.json` and `products_<area>.json` instead). Keep
+`scripts/dso-allowlist.json` identical to `GridCompany.all` in the app (`ios/Sources/ElprisCore/GridCompany.swift`).
 
-Data: Energinet, Energi Data Service (CC BY 4.0).
+Data: Energinet, Energi Data Service (CC BY 4.0); elpris.dk, Forsyningstilsynet.

@@ -1,0 +1,184 @@
+{
+ "zipCodes": [
+  {
+   "zipCode": 1812,
+   "city": "Frederiksberg C",
+   "distributionAreas": [
+    {
+     "gridArea": "791",
+     "name": "Radius Elnet A/S",
+     "gridCompanyName": "Radius Elnet A/S",
+     "gridCompanyLogo": "_19.png"
+    }
+   ]
+  },
+  {
+   "zipCode": 8732,
+   "city": "Hovedgård",
+   "distributionAreas": [
+    {
+     "gridArea": "131",
+     "name": "N1 A/S",
+     "gridCompanyName": "N1 A/S",
+     "gridCompanyLogo": "_54.png"
+    }
+   ]
+  },
+  {
+   "zipCode": 6100,
+   "city": "Haderslev",
+   "distributionAreas": [
+    {
+     "gridArea": "344",
+     "name": "N1 - Evonet",
+     "gridCompanyName": "N1",
+     "gridCompanyLogo": "_24.PNG"
+    }
+   ]
+  },
+  {
+   "zipCode": 6900,
+   "city": "Skjern",
+   "distributionAreas": [
+    {
+     "gridArea": "131",
+     "name": "N1 A/S",
+     "gridCompanyName": "N1 A/S",
+     "gridCompanyLogo": "_54.png"
+    },
+    {
+     "gridArea": "344",
+     "name": "N1 - Evonet",
+     "gridCompanyName": "N1",
+     "gridCompanyLogo": "_24.PNG"
+    }
+   ]
+  },
+  {
+   "zipCode": 2100,
+   "city": "København Ø",
+   "distributionAreas": [
+    {
+     "gridArea": "791",
+     "name": "Radius Elnet A/S",
+     "gridCompanyName": "Radius Elnet A/S",
+     "gridCompanyLogo": "_19.png"
+    }
+   ]
+  },
+  {
+   "zipCode": 7100,
+   "city": "Vejle",
+   "distributionAreas": [
+    {
+     "gridArea": "131",
+     "name": "N1 A/S",
+     "gridCompanyName": "N1 A/S",
+     "gridCompanyLogo": "_54.png"
+    },
+    {
+     "gridArea": "344",
+     "name": "N1 - Evonet",
+     "gridCompanyName": "N1",
+     "gridCompanyLogo": "_24.PNG"
+    }
+   ]
+  }
+ ],
+ "productTypes": [
+  {
+   "id": 2,
+   "name": "Variabel"
+  },
+  {
+   "id": 1,
+   "name": "Fast"
+  }
+ ],
+ "productPriceUpdateIntervals": [
+  {
+   "id": 18,
+   "name": "Hvert kalender år"
+  },
+  {
+   "id": 1,
+   "name": "Hver dag"
+  },
+  {
+   "id": 17,
+   "name": "Hvert halve kalender år"
+  },
+  {
+   "id": 16,
+   "name": "Hvert tredje kvartal"
+  },
+  {
+   "id": 20,
+   "name": "Aldrig"
+  },
+  {
+   "id": 2,
+   "name": "Hver uge"
+  },
+  {
+   "id": 14,
+   "name": "Hver tolvte måned"
+  },
+  {
+   "id": 10,
+   "name": "Hver ottende måned"
+  },
+  {
+   "id": 6,
+   "name": "Hver fjerde måned"
+  },
+  {
+   "id": 19,
+   "name": "Hvert andet kalender år"
+  },
+  {
+   "id": 5,
+   "name": "hver tredje måned"
+  },
+  {
+   "id": 3,
+   "name": "Hver måned"
+  },
+  {
+   "id": 12,
+   "name": "Hver tiende måned"
+  },
+  {
+   "id": 15,
+   "name": "Hvert kvartal"
+  },
+  {
+   "id": 21,
+   "name": "Ikke angivet"
+  },
+  {
+   "id": 8,
+   "name": "Hver sjette måned"
+  },
+  {
+   "id": 11,
+   "name": "Hver niende måned"
+  },
+  {
+   "id": 13,
+   "name": "Hver ellevte måned"
+  },
+  {
+   "id": 9,
+   "name": "Hver syvende måned"
+  },
+  {
+   "id": 7,
+   "name": "Hver femte måned"
+  },
+  {
+   "id": 4,
+   "name": "Hver anden måned"
+  }
+ ]
+}
