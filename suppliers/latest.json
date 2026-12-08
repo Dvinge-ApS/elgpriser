@@ -1,0 +1,2511 @@
+{
+ "schemaVersion": 1,
+ "source": "Kilde: elpris.dk (Forsyningstilsynet)",
+ "fetchedAt": "2026-12-08T04:40:44Z",
+ "suppliers": [
+  {
+   "id": "4112",
+   "name": "Andel Energi",
+   "products": [
+    {
+     "id": "616",
+     "name": "FlexEnergi",
+     "lastUpdate": "2026-11-30",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-07-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.1171, 0.1171, 0.1171, 0.1171, 0.1171, 0.1171, 0.1171, 0.1171, 0.1171, 0.1171, 0.1171, 0.1171, 0.1171, 0.1171, 0.1171, 0.1171, 0.1171, 0.1171, 0.1171, 0.1171, 0.1171, 0.1171, 0.1171, 0.1171],
+       "subscriptionExclVAT": 16.0
+      }
+     ]
+    },
+    {
+     "id": "184",
+     "name": "SolEnergi",
+     "lastUpdate": "2026-11-30",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-10-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.1677, 0.1677, 0.1677, 0.1677, 0.1677, 0.1677, 0.1677, 0.1677, 0.1677, 0.1677, 0.1677, 0.1677, 0.1677, 0.1677, 0.1677, 0.1677, 0.1677, 0.1677, 0.1677, 0.1677, 0.1677, 0.1677, 0.1677, 0.1677],
+       "subscriptionExclVAT": 16.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4120",
+   "name": "AURA",
+   "products": [
+    {
+     "id": "6887",
+     "name": "AURA FlexEl",
+     "lastUpdate": "2026-01-14",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2023-04-01",
+       "validTo": "2028-01-01",
+       "hourlyExclVAT": [0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08],
+       "subscriptionExclVAT": 16.67
+      }
+     ]
+    },
+    {
+     "id": "474",
+     "name": "AURA FlexEl Rabat 500 kr.",
+     "lastUpdate": "2026-07-07",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-07-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08],
+       "subscriptionExclVAT": 16.67
+      }
+     ]
+    },
+    {
+     "id": "475",
+     "name": "AURA FlexEl VE",
+     "lastUpdate": "2026-12-07",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-10-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.1515, 0.1515, 0.1515, 0.1515, 0.1515, 0.1515, 0.1515, 0.1515, 0.1515, 0.1515, 0.1515, 0.1515, 0.1515, 0.1515, 0.1515, 0.1515, 0.1515, 0.1515, 0.1515, 0.1515, 0.1515, 0.1515, 0.1515, 0.1515],
+       "subscriptionExclVAT": 16.67
+      }
+     ]
+    },
+    {
+     "id": "279",
+     "name": "AURA FællesEl",
+     "lastUpdate": "2026-01-14",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2023-07-01",
+       "validTo": "2028-01-01",
+       "hourlyExclVAT": [0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08],
+       "subscriptionExclVAT": 16.67
+      }
+     ]
+    },
+    {
+     "id": "729",
+     "name": "AURA Light",
+     "lastUpdate": "2026-05-04",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-04-22",
+       "validTo": "2028-01-01",
+       "hourlyExclVAT": [0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    },
+    {
+     "id": "736",
+     "name": "AURA Light Rabat 500 kr.",
+     "lastUpdate": "2026-07-07",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-07-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184, 0.184],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    },
+    {
+     "id": "490",
+     "name": "AURA POWER",
+     "lastUpdate": "2026-01-14",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-03-19",
+       "validTo": "2028-01-01",
+       "hourlyExclVAT": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+       "subscriptionExclVAT": 39.2
+      }
+     ]
+    },
+    {
+     "id": "508",
+     "name": "AURA POWER Rabat 500 kr.",
+     "lastUpdate": "2026-07-07",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-07-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+       "subscriptionExclVAT": 39.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4108",
+   "name": "Bornholms Energi",
+   "products": [
+    {
+     "id": "578",
+     "name": "TimeEnergi",
+     "lastUpdate": "2026-11-12",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-09-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05],
+       "subscriptionExclVAT": 16.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4550",
+   "name": "Cheap Energy",
+   "products": [
+    {
+     "id": "395",
+     "name": "Variabel Garanti",
+     "lastUpdate": "2026-12-02",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-12-12",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232],
+       "subscriptionExclVAT": 23.2
+      }
+     ]
+    },
+    {
+     "id": "781",
+     "name": "Variabel Garanti Kampagne",
+     "lastUpdate": "2026-11-11",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-11-11",
+       "validTo": "2027-11-12",
+       "hourlyExclVAT": [0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    },
+    {
+     "id": "680",
+     "name": "Variabel Garanti Nykund",
+     "lastUpdate": "2026-09-03",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-12-01",
+       "validTo": "2027-09-04",
+       "hourlyExclVAT": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5300",
+   "name": "Clever",
+   "products": [
+    {
+     "id": "7756",
+     "name": "Clever Power",
+     "lastUpdate": "2026-02-02",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2023-01-01",
+       "validTo": "2030-02-01",
+       "hourlyExclVAT": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+       "subscriptionExclVAT": 47.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "134",
+   "name": "Dansk Energiforsyning",
+   "products": [
+    {
+     "id": "553",
+     "name": "FlexEl",
+     "lastUpdate": "2025-09-10",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-09-01",
+       "validTo": "2030-09-02",
+       "hourlyExclVAT": [0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09],
+       "subscriptionExclVAT": 23.2
+      }
+     ]
+    },
+    {
+     "id": "554",
+     "name": "SpotEl",
+     "lastUpdate": "2025-09-10",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-09-01",
+       "validTo": "2030-09-02",
+       "hourlyExclVAT": [0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025],
+       "subscriptionExclVAT": 48.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4900",
+   "name": "Dansk Strøm",
+   "products": [
+    {
+     "id": "332",
+     "name": "Flex + Rabat",
+     "lastUpdate": "2026-10-22",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2023-11-02",
+       "validTo": "2029-11-02",
+       "hourlyExclVAT": [0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001],
+       "subscriptionExclVAT": 29.0
+      }
+     ]
+    },
+    {
+     "id": "779",
+     "name": "Intro FLEX",
+     "lastUpdate": "2026-10-22",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-10-01",
+       "validTo": "2029-10-02",
+       "hourlyExclVAT": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4500",
+   "name": "DCC Energi",
+   "products": [
+    {
+     "id": "487",
+     "name": "DCC Energi Flex",
+     "lastUpdate": "2026-01-11",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-03-01",
+       "validTo": "2027-01-02",
+       "hourlyExclVAT": [0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06],
+       "subscriptionExclVAT": 20.0
+      }
+     ]
+    },
+    {
+     "id": "484",
+     "name": "DCC Energi Flex VE",
+     "lastUpdate": "2026-01-11",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-03-01",
+       "validTo": "2027-01-02",
+       "hourlyExclVAT": [0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088],
+       "subscriptionExclVAT": 20.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "139",
+   "name": "Ebbefos Energihandel",
+   "products": [
+    {
+     "id": "734",
+     "name": "Bare Strøm",
+     "lastUpdate": "2026-09-23",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-05-01",
+       "validTo": "2027-07-01",
+       "hourlyExclVAT": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+       "subscriptionExclVAT": 28.0
+      }
+     ]
+    },
+    {
+     "id": "735",
+     "name": "Lavt Forbrug",
+     "lastUpdate": "2026-05-20",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-05-01",
+       "validTo": "2027-07-01",
+       "hourlyExclVAT": [0.144, 0.144, 0.144, 0.144, 0.144, 0.144, 0.144, 0.144, 0.144, 0.144, 0.144, 0.144, 0.144, 0.144, 0.144, 0.144, 0.144, 0.144, 0.144, 0.144, 0.144, 0.144, 0.144, 0.144],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    },
+    {
+     "id": "712",
+     "name": "Strøm+",
+     "lastUpdate": "2026-04-09",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-01-01",
+       "validTo": "2028-01-01",
+       "hourlyExclVAT": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+       "subscriptionExclVAT": 55.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "133",
+   "name": "EGO",
+   "products": [
+    {
+     "id": "607",
+     "name": "EGO El og Bil",
+     "lastUpdate": "2026-05-28",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-07-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    },
+    {
+     "id": "608",
+     "name": "EGO Spot El",
+     "lastUpdate": "2026-05-28",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2024-04-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4122",
+   "name": "Energi Fyn",
+   "products": [
+    {
+     "id": "745",
+     "name": "FleksibEl højt forbrug",
+     "lastUpdate": "2026-08-24",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-08-01",
+       "hourlyExclVAT": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+       "subscriptionExclVAT": 47.2
+      }
+     ]
+    },
+    {
+     "id": "760",
+     "name": "FleksibEl lavt forbrug",
+     "lastUpdate": "2026-08-24",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-08-01",
+       "hourlyExclVAT": [0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    },
+    {
+     "id": "660",
+     "name": "FynskSupportEl",
+     "lastUpdate": "2026-10-14",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-08-01",
+       "hourlyExclVAT": [0.108, 0.108, 0.108, 0.108, 0.108, 0.108, 0.108, 0.108, 0.108, 0.108, 0.108, 0.108, 0.108, 0.108, 0.108, 0.108, 0.108, 0.108, 0.108, 0.108, 0.108, 0.108, 0.108, 0.108],
+       "subscriptionExclVAT": 16.0
+      }
+     ]
+    },
+    {
+     "id": "656",
+     "name": "SpotEl",
+     "lastUpdate": "2026-10-14",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-08-01",
+       "hourlyExclVAT": [0.112, 0.112, 0.112, 0.112, 0.112, 0.112, 0.112, 0.112, 0.112, 0.112, 0.112, 0.112, 0.112, 0.112, 0.112, 0.112, 0.112, 0.112, 0.112, 0.112, 0.112, 0.112, 0.112, 0.112],
+       "subscriptionExclVAT": 16.0
+      }
+     ]
+    },
+    {
+     "id": "780",
+     "name": "SpotEl 6 mdr. gratis abb.",
+     "lastUpdate": "2026-11-04",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-11-03",
+       "validTo": "2027-10-01",
+       "hourlyExclVAT": [0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4101",
+   "name": "Energi Viborg",
+   "products": [
+    {
+     "id": "200",
+     "name": "Flex El",
+     "lastUpdate": "2026-12-02",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-10-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05],
+       "subscriptionExclVAT": 16.0
+      }
+     ]
+    },
+    {
+     "id": "307",
+     "name": "Flex El Klima",
+     "lastUpdate": "2026-12-02",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-10-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12],
+       "subscriptionExclVAT": 16.0
+      }
+     ]
+    },
+    {
+     "id": "304",
+     "name": "Intro Flex El",
+     "lastUpdate": "2026-12-02",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-10-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    },
+    {
+     "id": "306",
+     "name": "Intro Flex El Klima",
+     "lastUpdate": "2026-12-02",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-10-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    },
+    {
+     "id": "201",
+     "name": "Saml Flex El",
+     "lastUpdate": "2026-12-07",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-10-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    },
+    {
+     "id": "312",
+     "name": "Saml Flex El Klima",
+     "lastUpdate": "2026-12-02",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-10-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "110",
+   "name": "Energidrift",
+   "products": [
+    {
+     "id": "762",
+     "name": "Variabel Pris",
+     "lastUpdate": "2026-10-29",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-10-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 0.19, 0.19],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "117",
+   "name": "Energy Nordic",
+   "products": [
+    {
+     "id": "265",
+     "name": "Nordic Flex+",
+     "lastUpdate": "2024-06-20",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2024-05-01",
+       "validTo": "2028-01-02",
+       "hourlyExclVAT": [0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1],
+       "subscriptionExclVAT": 8.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "132",
+   "name": "Enkel Energi",
+   "products": [
+    {
+     "id": "533",
+     "name": "enkel kvartal",
+     "lastUpdate": "2025-08-27",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-08-27",
+       "validTo": "2028-09-01",
+       "hourlyExclVAT": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+       "subscriptionExclVAT": 14.4
+      }
+     ]
+    },
+    {
+     "id": "534",
+     "name": "enkel natur",
+     "lastUpdate": "2025-08-27",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-08-27",
+       "validTo": "2029-09-01",
+       "hourlyExclVAT": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+       "subscriptionExclVAT": 38.4
+      }
+     ]
+    },
+    {
+     "id": "679",
+     "name": "enkel natur Plus",
+     "lastUpdate": "2025-12-11",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-11-16",
+       "validTo": "2028-01-01",
+       "hourlyExclVAT": [0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016],
+       "subscriptionExclVAT": 38.4
+      }
+     ]
+    },
+    {
+     "id": "459",
+     "name": "Enkel Strøm",
+     "lastUpdate": "2025-08-27",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-08-05",
+       "validTo": "2027-03-01",
+       "hourlyExclVAT": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+       "subscriptionExclVAT": 22.4
+      }
+     ]
+    },
+    {
+     "id": "678",
+     "name": "enkel Strøm Plus",
+     "lastUpdate": "2025-12-11",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-11-16",
+       "validTo": "2028-01-01",
+       "hourlyExclVAT": [0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016],
+       "subscriptionExclVAT": 22.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "111",
+   "name": "ENLY",
+   "products": [
+    {
+     "id": "473",
+     "name": "Grøn Variabel",
+     "lastUpdate": "2025-12-09",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-09-19",
+       "validTo": "2039-01-08",
+       "hourlyExclVAT": [0.17, 0.17, 0.17, 0.17, 0.17, 0.17, 0.17, 0.17, 0.17, 0.17, 0.17, 0.17, 0.17, 0.17, 0.17, 0.17, 0.17, 0.17, 0.17, 0.17, 0.17, 0.17, 0.17, 0.17],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "136",
+   "name": "EVDK",
+   "products": [
+    {
+     "id": "530",
+     "name": "evdk Energi",
+     "lastUpdate": "2025-12-23",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-12-01",
+       "validTo": "2029-06-13",
+       "hourlyExclVAT": [0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072],
+       "subscriptionExclVAT": 23.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4117",
+   "name": "EWII",
+   "products": [
+    {
+     "id": "674",
+     "name": "Basis El",
+     "lastUpdate": "2026-08-18",
+     "allGridCompanies": false,
+     "gridCompanyGLNs": [
+      "5790000392261",
+      "5790000392551",
+      "5790000395620",
+      "5790000610099",
+      "5790000610839",
+      "5790000610877",
+      "5790000610976",
+      "5790000681105",
+      "5790000681327",
+      "5790000681358",
+      "5790000682102",
+      "5790000704842",
+      "5790000706419",
+      "5790000836727",
+      "5790001088217",
+      "5790001088309",
+      "5790001089023",
+      "5790001089030",
+      "5790001090111",
+      "5790001090166",
+      "5790001095239",
+      "5790001095277",
+      "5790001095376",
+      "5790001095444",
+      "5790001095451",
+      "5790001100520",
+      "5790001103460"
+     ],
+     "schedules": [
+      {
+       "validFrom": "2026-07-01",
+       "validTo": "2028-06-01",
+       "hourlyExclVAT": [0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    },
+    {
+     "id": "674",
+     "name": "Basis El",
+     "lastUpdate": "2026-08-18",
+     "allGridCompanies": false,
+     "gridCompanyGLNs": [
+      "5790000705184",
+      "5790000705689",
+      "5790000706686",
+      "5790000836239",
+      "5790001089375"
+     ],
+     "schedules": [
+      {
+       "validFrom": "2026-07-01",
+       "validTo": "2027-01-02",
+       "hourlyExclVAT": [0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132, 0.132],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    },
+    {
+     "id": "775",
+     "name": "Intro El",
+     "lastUpdate": "2026-09-29",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-10-01",
+       "validTo": "2027-04-19",
+       "hourlyExclVAT": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    },
+    {
+     "id": "709",
+     "name": "Lade El",
+     "lastUpdate": "2026-12-07",
+     "allGridCompanies": false,
+     "gridCompanyGLNs": [
+      "5790000392261",
+      "5790000392551",
+      "5790000395620",
+      "5790000610099",
+      "5790000610839",
+      "5790000610877",
+      "5790000610976",
+      "5790000681105",
+      "5790000681327",
+      "5790000681358",
+      "5790000682102",
+      "5790000704842",
+      "5790000706419",
+      "5790000836727",
+      "5790001088217",
+      "5790001088309",
+      "5790001089023",
+      "5790001089030",
+      "5790001090111",
+      "5790001090166",
+      "5790001095239",
+      "5790001095277",
+      "5790001095376",
+      "5790001095444",
+      "5790001095451",
+      "5790001100520",
+      "5790001103460"
+     ],
+     "schedules": [
+      {
+       "validFrom": "2026-05-05",
+       "validTo": "2045-03-02",
+       "hourlyExclVAT": [0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052],
+       "subscriptionExclVAT": 39.2
+      }
+     ]
+    },
+    {
+     "id": "709",
+     "name": "Lade El",
+     "lastUpdate": "2026-12-07",
+     "allGridCompanies": false,
+     "gridCompanyGLNs": [
+      "5790000705184",
+      "5790000705689",
+      "5790000706686",
+      "5790000836239",
+      "5790001089375"
+     ],
+     "schedules": [
+      {
+       "validFrom": "2026-05-05",
+       "validTo": "2040-03-02",
+       "hourlyExclVAT": [0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052],
+       "subscriptionExclVAT": 39.2
+      }
+     ]
+    },
+    {
+     "id": "672",
+     "name": "Plus El",
+     "lastUpdate": "2026-08-18",
+     "allGridCompanies": false,
+     "gridCompanyGLNs": [
+      "5790000392261",
+      "5790000392551",
+      "5790000395620",
+      "5790000610099",
+      "5790000610839",
+      "5790000610877",
+      "5790000610976",
+      "5790000681105",
+      "5790000681327",
+      "5790000681358",
+      "5790000682102",
+      "5790000704842",
+      "5790000706419",
+      "5790000836727",
+      "5790001088217",
+      "5790001088309",
+      "5790001089023",
+      "5790001089030",
+      "5790001090111",
+      "5790001090166",
+      "5790001095239",
+      "5790001095277",
+      "5790001095376",
+      "5790001095444",
+      "5790001095451",
+      "5790001100520",
+      "5790001103460"
+     ],
+     "schedules": [
+      {
+       "validFrom": "2025-12-03",
+       "validTo": "2027-06-02",
+       "hourlyExclVAT": [0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052],
+       "subscriptionExclVAT": 23.2
+      }
+     ]
+    },
+    {
+     "id": "672",
+     "name": "Plus El",
+     "lastUpdate": "2026-08-18",
+     "allGridCompanies": false,
+     "gridCompanyGLNs": [
+      "5790000705184",
+      "5790000705689",
+      "5790000706686",
+      "5790000836239",
+      "5790001089375"
+     ],
+     "schedules": [
+      {
+       "validFrom": "2026-07-01",
+       "validTo": "2027-11-02",
+       "hourlyExclVAT": [0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052, 0.052],
+       "subscriptionExclVAT": 23.2
+      }
+     ]
+    },
+    {
+     "id": "584",
+     "name": "Prisloft",
+     "lastUpdate": "2025-09-18",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-09-01",
+       "validTo": "2028-09-02",
+       "hourlyExclVAT": [0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4],
+       "subscriptionExclVAT": 12.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "123",
+   "name": "Fair Strøm",
+   "products": [
+    {
+     "id": "601",
+     "name": "Fair Spot Måned",
+     "lastUpdate": "2025-09-19",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-09-19",
+       "validTo": "2028-09-20",
+       "hourlyExclVAT": [0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15],
+       "subscriptionExclVAT": 39.2
+      }
+     ]
+    },
+    {
+     "id": "737",
+     "name": "Fair Variabel",
+     "lastUpdate": "2026-07-02",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-07-01",
+       "validTo": "2029-12-02",
+       "hourlyExclVAT": [0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2],
+       "subscriptionExclVAT": 31.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4751",
+   "name": "Forskel",
+   "products": [
+    {
+     "id": "555",
+     "name": "FlexEl",
+     "lastUpdate": "2025-09-10",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-09-01",
+       "validTo": "2030-09-02",
+       "hourlyExclVAT": [0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09],
+       "subscriptionExclVAT": 23.2
+      }
+     ]
+    },
+    {
+     "id": "556",
+     "name": "SpotEl",
+     "lastUpdate": "2025-09-10",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-09-02",
+       "validTo": "2031-09-03",
+       "hourlyExclVAT": [0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025],
+       "subscriptionExclVAT": 48.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4127",
+   "name": "Frederikshavn Elhandel",
+   "products": [
+    {
+     "id": "707",
+     "name": "FordEl",
+     "lastUpdate": "2026-12-07",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-03-06",
+       "validTo": "2034-09-08",
+       "hourlyExclVAT": [0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072, 0.072],
+       "subscriptionExclVAT": 12.0
+      }
+     ]
+    },
+    {
+     "id": "708",
+     "name": "FordEl Miljø",
+     "lastUpdate": "2026-03-06",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-03-06",
+       "validTo": "2036-03-15",
+       "hourlyExclVAT": [0.0825, 0.0825, 0.0825, 0.0825, 0.0825, 0.0825, 0.0825, 0.0825, 0.0825, 0.0825, 0.0825, 0.0825, 0.0825, 0.0825, 0.0825, 0.0825, 0.0825, 0.0825, 0.0825, 0.0825, 0.0825, 0.0825, 0.0825, 0.0825],
+       "subscriptionExclVAT": 12.0
+      }
+     ]
+    },
+    {
+     "id": "212",
+     "name": "Time El 2",
+     "lastUpdate": "2026-02-02",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2024-08-01",
+       "validTo": "2032-01-01",
+       "hourlyExclVAT": [0.0336, 0.0336, 0.0336, 0.0336, 0.0336, 0.0336, 0.0336, 0.0336, 0.0336, 0.0336, 0.0336, 0.0336, 0.0336, 0.0336, 0.0336, 0.0336, 0.0336, 0.0336, 0.0336, 0.0336, 0.0336, 0.0336, 0.0336, 0.0336],
+       "subscriptionExclVAT": 23.2
+      }
+     ]
+    },
+    {
+     "id": "214",
+     "name": "Time El Miljø 1",
+     "lastUpdate": "2026-02-02",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-01-01",
+       "validTo": "2030-08-01",
+       "hourlyExclVAT": [0.0509, 0.0509, 0.0509, 0.0509, 0.0509, 0.0509, 0.0509, 0.0509, 0.0509, 0.0509, 0.0509, 0.0509, 0.0509, 0.0509, 0.0509, 0.0509, 0.0509, 0.0509, 0.0509, 0.0509, 0.0509, 0.0509, 0.0509, 0.0509],
+       "subscriptionExclVAT": 23.2
+      }
+     ]
+    },
+    {
+     "id": "213",
+     "name": "Time El Miljø Privat 2",
+     "lastUpdate": "2026-02-02",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-01-01",
+       "validTo": "2031-01-01",
+       "hourlyExclVAT": [0.0445, 0.0445, 0.0445, 0.0445, 0.0445, 0.0445, 0.0445, 0.0445, 0.0445, 0.0445, 0.0445, 0.0445, 0.0445, 0.0445, 0.0445, 0.0445, 0.0445, 0.0445, 0.0445, 0.0445, 0.0445, 0.0445, 0.0445, 0.0445],
+       "subscriptionExclVAT": 23.2
+      }
+     ]
+    },
+    {
+     "id": "175",
+     "name": "Time El Privat 1",
+     "lastUpdate": "2026-02-02",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-02-02",
+       "validTo": "2032-12-30",
+       "hourlyExclVAT": [0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04],
+       "subscriptionExclVAT": 23.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4107",
+   "name": "Gasel",
+   "products": [
+    {
+     "id": "535",
+     "name": "El til børspris 6 øre",
+     "lastUpdate": "2026-05-01",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-08-29",
+       "hourlyExclVAT": [0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4124",
+   "name": "GEV",
+   "products": [
+    {
+     "id": "465",
+     "name": "GEVSPOT",
+     "lastUpdate": "2025-09-29",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-01-01",
+       "hourlyExclVAT": [0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067],
+       "subscriptionExclVAT": 14.0
+      }
+     ]
+    },
+    {
+     "id": "466",
+     "name": "GEVSPOT INTRO",
+     "lastUpdate": "2025-06-18",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-01-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    },
+    {
+     "id": "637",
+     "name": "GEVSPOTKVT",
+     "lastUpdate": "2025-10-21",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-10-21",
+       "hourlyExclVAT": [0.028, 0.028, 0.028, 0.028, 0.028, 0.028, 0.028, 0.028, 0.028, 0.028, 0.028, 0.028, 0.028, 0.028, 0.028, 0.028, 0.028, 0.028, 0.028, 0.028, 0.028, 0.028, 0.028, 0.028],
+       "subscriptionExclVAT": 23.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4251",
+   "name": "go'energi",
+   "products": [
+    {
+     "id": "623",
+     "name": "go ferie energi",
+     "lastUpdate": "2026-10-11",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-10-09",
+       "hourlyExclVAT": [0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    },
+    {
+     "id": "624",
+     "name": "go ferie vind",
+     "lastUpdate": "2026-10-11",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-10-09",
+       "hourlyExclVAT": [0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    },
+    {
+     "id": "620",
+     "name": "go kvartal energi",
+     "lastUpdate": "2026-10-11",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-10-09",
+       "hourlyExclVAT": [0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06],
+       "subscriptionExclVAT": 12.0
+      }
+     ]
+    },
+    {
+     "id": "622",
+     "name": "go kvartal vind",
+     "lastUpdate": "2026-10-11",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-10-09",
+       "hourlyExclVAT": [0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1],
+       "subscriptionExclVAT": 12.0
+      }
+     ]
+    },
+    {
+     "id": "619",
+     "name": "go måned energi",
+     "lastUpdate": "2026-10-11",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-10-09",
+       "hourlyExclVAT": [0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06],
+       "subscriptionExclVAT": 23.2
+      }
+     ]
+    },
+    {
+     "id": "621",
+     "name": "go måned vind",
+     "lastUpdate": "2026-10-11",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-10-09",
+       "hourlyExclVAT": [0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1],
+       "subscriptionExclVAT": 23.2
+      }
+     ]
+    },
+    {
+     "id": "741",
+     "name": "go studie energi",
+     "lastUpdate": "2026-07-30",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-07-01",
+       "validTo": "2051-07-02",
+       "hourlyExclVAT": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+       "subscriptionExclVAT": 15.2
+      }
+     ]
+    },
+    {
+     "id": "742",
+     "name": "go studie vind",
+     "lastUpdate": "2026-07-30",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-07-01",
+       "validTo": "2051-07-02",
+       "hourlyExclVAT": [0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05],
+       "subscriptionExclVAT": 15.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "127",
+   "name": "Green Power Energy",
+   "products": [
+    {
+     "id": "629",
+     "name": "Variabel pris privat",
+     "lastUpdate": "2025-10-06",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-09-01",
+       "validTo": "2028-10-03",
+       "hourlyExclVAT": [0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001],
+       "subscriptionExclVAT": 29.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "112",
+   "name": "Greenbow",
+   "products": [
+    {
+     "id": "723",
+     "name": "Greenbow Spot On",
+     "lastUpdate": "2026-04-15",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-04-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.096, 0.096, 0.096, 0.096, 0.096, 0.096, 0.096, 0.096, 0.096, 0.096, 0.096, 0.096, 0.096, 0.096, 0.096, 0.096, 0.096, 0.096, 0.096, 0.096, 0.096, 0.096, 0.096, 0.096],
+       "subscriptionExclVAT": 15.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4106",
+   "name": "Jysk Energi",
+   "products": [
+    {
+     "id": "315",
+     "name": "Min Strøm",
+     "lastUpdate": "2025-12-17",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-12-17",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04],
+       "subscriptionExclVAT": 20.0
+      }
+     ]
+    },
+    {
+     "id": "313",
+     "name": "Variabel Grøn Strøm",
+     "lastUpdate": "2026-02-18",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-12-17",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06],
+       "subscriptionExclVAT": 39.2
+      }
+     ]
+    },
+    {
+     "id": "314",
+     "name": "Variabel Strøm",
+     "lastUpdate": "2025-12-17",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-12-17",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+       "subscriptionExclVAT": 39.2
+      }
+     ]
+    },
+    {
+     "id": "640",
+     "name": "Variabel Strøm med Klima",
+     "lastUpdate": "2025-12-17",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-10-01",
+       "validTo": "2031-11-01",
+       "hourlyExclVAT": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5351",
+   "name": "Kärnfull Energi",
+   "products": [
+    {
+     "id": "580",
+     "name": "Karnfull Atomkraft",
+     "lastUpdate": "2025-09-17",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-08-01",
+       "validTo": "2040-09-02",
+       "hourlyExclVAT": [0.0594, 0.0594, 0.0594, 0.0594, 0.0594, 0.0594, 0.0594, 0.0594, 0.0594, 0.0594, 0.0594, 0.0594, 0.0594, 0.0594, 0.0594, 0.0594, 0.0594, 0.0594, 0.0594, 0.0594, 0.0594, 0.0594, 0.0594, 0.0594],
+       "subscriptionExclVAT": 31.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "135",
+   "name": "Keima",
+   "products": [
+    {
+     "id": "635",
+     "name": "Flex Strøm Privat",
+     "lastUpdate": "2026-03-04",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-01-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.0001, 0.0001, 0.0001, 0.0001, 0.0001, 0.0001, 0.0001, 0.0001, 0.0001, 0.0001, 0.0001, 0.0001, 0.0001, 0.0001, 0.0001, 0.0001, 0.0001, 0.0001, 0.0001, 0.0001, 0.0001, 0.0001, 0.0001, 0.0001],
+       "subscriptionExclVAT": 50.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4126",
+   "name": "Kronborg El",
+   "products": [
+    {
+     "id": "559",
+     "name": "Kronborg El Kvartal",
+     "lastUpdate": "2026-04-08",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-01-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05],
+       "subscriptionExclVAT": 13.6
+      }
+     ]
+    },
+    {
+     "id": "560",
+     "name": "Kronborg El Måned",
+     "lastUpdate": "2026-04-08",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-01-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05],
+       "subscriptionExclVAT": 25.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5200",
+   "name": "Lokal Energi",
+   "products": [
+    {
+     "id": "7411",
+     "name": "Lokal Energi",
+     "lastUpdate": "2024-01-09",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2021-01-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08],
+       "subscriptionExclVAT": 23.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5350",
+   "name": "Looad",
+   "products": [
+    {
+     "id": "7856",
+     "name": "Looad Energy",
+     "lastUpdate": "2025-12-22",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2023-05-31",
+       "validTo": "2029-08-03",
+       "hourlyExclVAT": [0.064, 0.064, 0.064, 0.064, 0.064, 0.064, 0.064, 0.064, 0.064, 0.064, 0.064, 0.064, 0.064, 0.064, 0.064, 0.064, 0.064, 0.064, 0.064, 0.064, 0.064, 0.064, 0.064, 0.064],
+       "subscriptionExclVAT": 15.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4165",
+   "name": "Modstrøm",
+   "products": [
+    {
+     "id": "480",
+     "name": "enkEL",
+     "lastUpdate": "2025-09-15",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-01-17",
+       "validTo": "2029-01-18",
+       "hourlyExclVAT": [0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08],
+       "subscriptionExclVAT": 8.0
+      }
+     ]
+    },
+    {
+     "id": "7908",
+     "name": "Modstrøm Overgangsprodukt",
+     "lastUpdate": "2025-09-15",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2024-01-01",
+       "validTo": "2027-01-02",
+       "hourlyExclVAT": [0.368, 0.368, 0.368, 0.368, 0.368, 0.368, 0.368, 0.368, 0.368, 0.368, 0.368, 0.368, 0.368, 0.368, 0.368, 0.368, 0.368, 0.368, 0.368, 0.368, 0.368, 0.368, 0.368, 0.368],
+       "subscriptionExclVAT": 46.4
+      }
+     ]
+    },
+    {
+     "id": "404",
+     "name": "NemEL",
+     "lastUpdate": "2025-09-15",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2024-04-29",
+       "validTo": "2029-04-27",
+       "hourlyExclVAT": [0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04],
+       "subscriptionExclVAT": 8.0
+      }
+     ]
+    },
+    {
+     "id": "418",
+     "name": "SpotEL Premium",
+     "lastUpdate": "2025-09-15",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2024-01-01",
+       "validTo": "2030-05-02",
+       "hourlyExclVAT": [0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.088, 0.4, 0.4, 0.4, 0.4, 0.088, 0.088, 0.088],
+       "subscriptionExclVAT": 71.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4201",
+   "name": "Nef Strøm",
+   "products": [
+    {
+     "id": "7309",
+     "name": "nef Basis med aconto",
+     "lastUpdate": "2026-01-27",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-01-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036],
+       "subscriptionExclVAT": 20.0
+      }
+     ]
+    },
+    {
+     "id": "227",
+     "name": "nef Basis uden aconto",
+     "lastUpdate": "2026-01-27",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-01-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152],
+       "subscriptionExclVAT": 20.0
+      }
+     ]
+    },
+    {
+     "id": "467",
+     "name": "nef Bil og Bolig",
+     "lastUpdate": "2026-01-06",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-01-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.076, 0.076, 0.076, 0.076, 0.076, 0.076, 0.076, 0.076, 0.076, 0.076, 0.076, 0.076, 0.076, 0.076, 0.076, 0.076, 0.076, 0.076, 0.076, 0.076, 0.076, 0.076, 0.076, 0.076],
+       "subscriptionExclVAT": 20.0
+      }
+     ]
+    },
+    {
+     "id": "164",
+     "name": "nef SolOgVind med aconto",
+     "lastUpdate": "2026-01-27",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-01-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036, 0.1036],
+       "subscriptionExclVAT": 20.0
+      }
+     ]
+    },
+    {
+     "id": "228",
+     "name": "nef SolOgVind uden aconto",
+     "lastUpdate": "2026-01-27",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-01-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152],
+       "subscriptionExclVAT": 20.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "114",
+   "name": "Nordisk Energi",
+   "products": [
+    {
+     "id": "605",
+     "name": "FLEX",
+     "lastUpdate": "2026-10-20",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-08-01",
+       "validTo": "2030-09-03",
+       "hourlyExclVAT": [0.0064, 0.0064, 0.0064, 0.0064, 0.0064, 0.0064, 0.0064, 0.0064, 0.0064, 0.0064, 0.0064, 0.0064, 0.0064, 0.0064, 0.0064, 0.0064, 0.0064, 0.0064, 0.0064, 0.0064, 0.0064, 0.0064, 0.0064, 0.0064],
+       "subscriptionExclVAT": 23.2
+      }
+     ]
+    },
+    {
+     "id": "641",
+     "name": "FLEX+",
+     "lastUpdate": "2026-10-20",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-10-01",
+       "validTo": "2027-10-02",
+       "hourlyExclVAT": [0.2064, 0.2064, 0.2064, 0.2064, 0.2064, 0.2064, 0.2064, 0.2064, 0.2064, 0.2064, 0.2064, 0.2064, 0.2064, 0.2064, 0.2064, 0.2064, 0.2064, 0.2064, 0.2064, 0.2064, 0.2064, 0.2064, 0.2064, 0.2064],
+       "subscriptionExclVAT": 23.2
+      }
+     ]
+    },
+    {
+     "id": "642",
+     "name": "SPOT",
+     "lastUpdate": "2026-10-20",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-11-01",
+       "validTo": "2028-12-02",
+       "hourlyExclVAT": [0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    },
+    {
+     "id": "606",
+     "name": "SPOT+",
+     "lastUpdate": "2026-10-20",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-08-01",
+       "validTo": "2032-09-02",
+       "hourlyExclVAT": [0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4111",
+   "name": "Norlys",
+   "products": [
+    {
+     "id": "551",
+     "name": "FlexEl",
+     "lastUpdate": "2026-07-01",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-09-01",
+       "validTo": "2030-10-01",
+       "hourlyExclVAT": [0.0776, 0.0776, 0.0776, 0.0776, 0.0776, 0.0776, 0.0776, 0.0776, 0.0776, 0.0776, 0.0776, 0.0776, 0.0776, 0.0776, 0.0776, 0.0776, 0.0776, 0.0776, 0.0776, 0.0776, 0.0776, 0.0776, 0.0776, 0.0776],
+       "subscriptionExclVAT": 23.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4132",
+   "name": "OK",
+   "products": [
+    {
+     "id": "692",
+     "name": "OK Højt Forbrug",
+     "lastUpdate": "2026-11-30",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-12-02",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+       "subscriptionExclVAT": 39.2
+      }
+     ]
+    },
+    {
+     "id": "693",
+     "name": "OK Højt Forbrug vindstrøm",
+     "lastUpdate": "2026-11-30",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-12-02",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048, 0.048],
+       "subscriptionExclVAT": 39.2
+      }
+     ]
+    },
+    {
+     "id": "690",
+     "name": "OK Lavt Forbrug",
+     "lastUpdate": "2026-11-30",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-12-02",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    },
+    {
+     "id": "691",
+     "name": "OK Lavt Forbrug vindstrøm",
+     "lastUpdate": "2026-11-30",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-12-02",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "140",
+   "name": "Osmund",
+   "products": [
+    {
+     "id": "746",
+     "name": "Osmund Åben",
+     "lastUpdate": "2026-08-19",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-08-19",
+       "validTo": "2031-01-01",
+       "hourlyExclVAT": [0.0248, 0.0248, 0.0248, 0.0248, 0.0248, 0.0248, 0.0248, 0.0248, 0.0248, 0.0248, 0.0248, 0.0248, 0.0248, 0.0248, 0.0248, 0.0248, 0.0248, 0.0248, 0.0248, 0.0248, 0.0248, 0.0248, 0.0248, 0.0248],
+       "subscriptionExclVAT": 4.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4123",
+   "name": "Samstrøm",
+   "products": [
+    {
+     "id": "545",
+     "name": "Samstrøm REN SPAR",
+     "lastUpdate": "2025-09-09",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-08-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+       "subscriptionExclVAT": 32.0
+      }
+     ]
+    },
+    {
+     "id": "547",
+     "name": "Samstrøm REN SPAR Klima",
+     "lastUpdate": "2025-09-09",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-08-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.024, 0.024, 0.024, 0.024, 0.024, 0.024, 0.024, 0.024, 0.024, 0.024, 0.024, 0.024, 0.024, 0.024, 0.024, 0.024, 0.024, 0.024, 0.024, 0.024, 0.024, 0.024, 0.024, 0.024],
+       "subscriptionExclVAT": 32.0
+      }
+     ]
+    },
+    {
+     "id": "544",
+     "name": "Samstrøm REN SPOT",
+     "lastUpdate": "2025-09-09",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-08-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056],
+       "subscriptionExclVAT": 14.0
+      }
+     ]
+    },
+    {
+     "id": "546",
+     "name": "Samstrøm REN SPOT Klima",
+     "lastUpdate": "2025-09-09",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-08-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08],
+       "subscriptionExclVAT": 14.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4118",
+   "name": "SEF Energi",
+   "products": [
+    {
+     "id": "627",
+     "name": "BareEl Lille 0 kr. tillæg",
+     "lastUpdate": "2026-10-01",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-10-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+       "subscriptionExclVAT": 31.2
+      }
+     ]
+    },
+    {
+     "id": "643",
+     "name": "BareEl Lille 3 mdr gratis",
+     "lastUpdate": "2026-10-01",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-12-03",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    },
+    {
+     "id": "628",
+     "name": "BareEl Stor 0 kr. tillæg",
+     "lastUpdate": "2026-10-01",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-10-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+       "subscriptionExclVAT": 47.2
+      }
+     ]
+    },
+    {
+     "id": "644",
+     "name": "BareEl Stor 3 mdr gratis",
+     "lastUpdate": "2026-10-01",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-12-03",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    },
+    {
+     "id": "596",
+     "name": "MereEndEl Støt Vild natur",
+     "lastUpdate": "2026-10-01",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-09-22",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084],
+       "subscriptionExclVAT": 23.2
+      }
+     ]
+    },
+    {
+     "id": "550",
+     "name": "TimeEl variabel",
+     "lastUpdate": "2026-10-01",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-09-15",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084, 0.084],
+       "subscriptionExclVAT": 15.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4130",
+   "name": "SK Energi",
+   "products": [
+    {
+     "id": "183",
+     "name": "Flex El acontoafregnet",
+     "lastUpdate": "2026-01-05",
+     "allGridCompanies": false,
+     "gridCompanyGLNs": [
+      "5790000392261",
+      "5790000392551",
+      "5790000395620",
+      "5790000610099",
+      "5790000610839",
+      "5790000610877",
+      "5790000610976",
+      "5790000681105",
+      "5790000681327",
+      "5790000681358",
+      "5790000682102",
+      "5790000704842",
+      "5790000706419",
+      "5790000836727",
+      "5790001088217",
+      "5790001088309",
+      "5790001089023",
+      "5790001089030",
+      "5790001090111",
+      "5790001090166",
+      "5790001095239",
+      "5790001095277",
+      "5790001095376",
+      "5790001095444",
+      "5790001095451",
+      "5790001100520",
+      "5790001103460"
+     ],
+     "schedules": [
+      {
+       "validFrom": "2022-07-01",
+       "validTo": "2027-05-02",
+       "hourlyExclVAT": [0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1],
+       "subscriptionExclVAT": 12.0
+      }
+     ]
+    },
+    {
+     "id": "183",
+     "name": "Flex El acontoafregnet",
+     "lastUpdate": "2026-01-05",
+     "allGridCompanies": false,
+     "gridCompanyGLNs": [
+      "5790000705184",
+      "5790000705689",
+      "5790000706686",
+      "5790000836239",
+      "5790001089375"
+     ],
+     "schedules": [
+      {
+       "validFrom": "2022-07-01",
+       "validTo": "2028-08-07",
+       "hourlyExclVAT": [0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1],
+       "subscriptionExclVAT": 12.0
+      }
+     ]
+    },
+    {
+     "id": "300",
+     "name": "Flex El månedsafregnet",
+     "lastUpdate": "2026-01-05",
+     "allGridCompanies": false,
+     "gridCompanyGLNs": [
+      "5790000392261",
+      "5790000392551",
+      "5790000395620",
+      "5790000610099",
+      "5790000610839",
+      "5790000610877",
+      "5790000610976",
+      "5790000681105",
+      "5790000681327",
+      "5790000681358",
+      "5790000682102",
+      "5790000704842",
+      "5790000706419",
+      "5790000836727",
+      "5790001088217",
+      "5790001088309",
+      "5790001089023",
+      "5790001089030",
+      "5790001090111",
+      "5790001090166",
+      "5790001095239",
+      "5790001095277",
+      "5790001095376",
+      "5790001095444",
+      "5790001095451",
+      "5790001100520",
+      "5790001103460"
+     ],
+     "schedules": [
+      {
+       "validFrom": "2023-09-01",
+       "validTo": "2027-09-02",
+       "hourlyExclVAT": [0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1],
+       "subscriptionExclVAT": 12.0
+      }
+     ]
+    },
+    {
+     "id": "300",
+     "name": "Flex El månedsafregnet",
+     "lastUpdate": "2026-01-05",
+     "allGridCompanies": false,
+     "gridCompanyGLNs": [
+      "5790000705184",
+      "5790000705689",
+      "5790000706686",
+      "5790000836239",
+      "5790001089375"
+     ],
+     "schedules": [
+      {
+       "validFrom": "2023-09-01",
+       "validTo": "2028-01-01",
+       "hourlyExclVAT": [0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1],
+       "subscriptionExclVAT": 12.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4113",
+   "name": "Struer Energi",
+   "products": [
+    {
+     "id": "7100",
+     "name": "Flex",
+     "lastUpdate": "2025-09-26",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-05-02",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1],
+       "subscriptionExclVAT": 8.33
+      }
+     ]
+    },
+    {
+     "id": "513",
+     "name": "Flex Kampagne",
+     "lastUpdate": "2026-01-15",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-01-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4750",
+   "name": "Strømlinet",
+   "products": [
+    {
+     "id": "548",
+     "name": "FlexEl",
+     "lastUpdate": "2025-09-10",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-09-01",
+       "validTo": "2030-09-02",
+       "hourlyExclVAT": [0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09],
+       "subscriptionExclVAT": 23.2
+      }
+     ]
+    },
+    {
+     "id": "549",
+     "name": "SpotEl",
+     "lastUpdate": "2025-09-10",
+     "allGridCompanies": false,
+     "gridCompanyGLNs": [
+      "5790000392261",
+      "5790000392551",
+      "5790000395620",
+      "5790000610099",
+      "5790000610839",
+      "5790000610877",
+      "5790000610976",
+      "5790000681105",
+      "5790000681327",
+      "5790000681358",
+      "5790000682102",
+      "5790000704842",
+      "5790000705184",
+      "5790000705689",
+      "5790000706686",
+      "5790000836239",
+      "5790000836727",
+      "5790001088217",
+      "5790001088309",
+      "5790001089023",
+      "5790001089030",
+      "5790001089375",
+      "5790001090111",
+      "5790001090166",
+      "5790001095239",
+      "5790001095277",
+      "5790001095376",
+      "5790001095444",
+      "5790001095451",
+      "5790001100520",
+      "5790001103460"
+     ],
+     "schedules": [
+      {
+       "validFrom": "2025-09-01",
+       "validTo": "2030-09-02",
+       "hourlyExclVAT": [0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025, 0.025],
+       "subscriptionExclVAT": 48.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "138",
+   "name": "Tryg Energi",
+   "products": [
+    {
+     "id": "770",
+     "name": "TrygEnergi Enkel",
+     "lastUpdate": "2026-09-15",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-08-18",
+       "validTo": "2027-01-02",
+       "hourlyExclVAT": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+       "subscriptionExclVAT": 63.2
+      }
+     ]
+    },
+    {
+     "id": "771",
+     "name": "TrygEnergi Flex",
+     "lastUpdate": "2026-09-15",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-08-15",
+       "validTo": "2027-01-02",
+       "hourlyExclVAT": [0.16, 0.16, 0.16, 0.16, 0.16, 0.16, 0.16, 0.16, 0.16, 0.16, 0.16, 0.16, 0.16, 0.16, 0.16, 0.16, 0.16, 0.16, 0.16, 0.16, 0.16, 0.16, 0.16, 0.16],
+       "subscriptionExclVAT": 31.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "120",
+   "name": "Ungstrom",
+   "products": [
+    {
+     "id": "661",
+     "name": "Variabel",
+     "lastUpdate": "2026-03-12",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-03-12",
+       "validTo": "2026-12-20",
+       "hourlyExclVAT": [0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02],
+       "subscriptionExclVAT": 8.0
+      }
+     ]
+    },
+    {
+     "id": "662",
+     "name": "Variabel Studie",
+     "lastUpdate": "2026-03-12",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-03-12",
+       "validTo": "2027-11-20",
+       "hourlyExclVAT": [0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016, 0.016],
+       "subscriptionExclVAT": 8.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4128",
+   "name": "Verdo Go Green",
+   "products": [
+    {
+     "id": "540",
+     "name": "Variabel pris",
+     "lastUpdate": "2026-09-30",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-10-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161],
+       "subscriptionExclVAT": 23.2
+      }
+     ]
+    },
+    {
+     "id": "647",
+     "name": "Variabel pris Bolig2",
+     "lastUpdate": "2026-09-30",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-10-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161, 0.1161],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4253",
+   "name": "Vestforsyning El",
+   "products": [
+    {
+     "id": "6804",
+     "name": "PLUS",
+     "lastUpdate": "2025-08-19",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-07-01",
+       "hourlyExclVAT": [0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02],
+       "subscriptionExclVAT": 20.0
+      }
+     ]
+    },
+    {
+     "id": "197",
+     "name": "PLUS med vindcertifikater",
+     "lastUpdate": "2025-08-19",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-07-01",
+       "hourlyExclVAT": [0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1],
+       "subscriptionExclVAT": 20.0
+      }
+     ]
+    },
+    {
+     "id": "6805",
+     "name": "SPOT",
+     "lastUpdate": "2025-10-02",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-07-01",
+       "hourlyExclVAT": [0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04],
+       "subscriptionExclVAT": 12.0
+      }
+     ]
+    },
+    {
+     "id": "196",
+     "name": "SPOT med vindcertifikater",
+     "lastUpdate": "2025-03-25",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-07-01",
+       "hourlyExclVAT": [0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12],
+       "subscriptionExclVAT": 12.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4162",
+   "name": "Vesthimmerlands El-Forsyning",
+   "products": [
+    {
+     "id": "612",
+     "name": "Fri el Spot",
+     "lastUpdate": "2025-09-25",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-01-01",
+       "validTo": "2029-10-01",
+       "hourlyExclVAT": [0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1],
+       "subscriptionExclVAT": 25.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4250",
+   "name": "Vindstød",
+   "products": [
+    {
+     "id": "783",
+     "name": "BasisVind, UDEN binding",
+     "lastUpdate": "2026-11-23",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-11-23",
+       "validTo": "2028-01-01",
+       "hourlyExclVAT": [0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    },
+    {
+     "id": "575",
+     "name": "TimeEl, UDEN binding",
+     "lastUpdate": "2026-01-22",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2025-11-27",
+       "validTo": "2029-01-01",
+       "hourlyExclVAT": [0.392, 0.392, 0.392, 0.392, 0.392, 0.392, 0.392, 0.392, 0.392, 0.392, 0.392, 0.392, 0.392, 0.392, 0.392, 0.392, 0.392, 0.392, 0.392, 0.392, 0.392, 0.392, 0.392, 0.392],
+       "subscriptionExclVAT": 31.2
+      }
+     ]
+    },
+    {
+     "id": "784",
+     "name": "VE Flex, UDEN binding",
+     "lastUpdate": "2026-11-23",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-11-23",
+       "validTo": "2028-01-01",
+       "hourlyExclVAT": [0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056, 0.056],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4102",
+   "name": "Ø/strøm",
+   "products": [
+    {
+     "id": "684",
+     "name": "Øspot",
+     "lastUpdate": "2026-02-04",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-02-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05],
+       "subscriptionExclVAT": 19.0
+      }
+     ]
+    },
+    {
+     "id": "685",
+     "name": "Øspot VE",
+     "lastUpdate": "2026-02-04",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-02-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085],
+       "subscriptionExclVAT": 19.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4110",
+   "name": "Ørsted Erhverv",
+   "products": [
+    {
+     "id": "725",
+     "name": "TimeEl +Vind",
+     "lastUpdate": "2026-12-01",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-12-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.2127, 0.2127, 0.2127, 0.2127, 0.2127, 0.2127, 0.2127, 0.2127, 0.2127, 0.2127, 0.2127, 0.2127, 0.2127, 0.2127, 0.2127, 0.2127, 0.2127, 0.2127, 0.2127, 0.2127, 0.2127, 0.2127, 0.2127, 0.2127],
+       "subscriptionExclVAT": 25.0
+      }
+     ]
+    },
+    {
+     "id": "724",
+     "name": "Timepris El",
+     "lastUpdate": "2026-12-01",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-12-01",
+       "validTo": "2027-01-01",
+       "hourlyExclVAT": [0.1537, 0.1537, 0.1537, 0.1537, 0.1537, 0.1537, 0.1537, 0.1537, 0.1537, 0.1537, 0.1537, 0.1537, 0.1537, 0.1537, 0.1537, 0.1537, 0.1537, 0.1537, 0.1537, 0.1537, 0.1537, 0.1537, 0.1537, 0.1537],
+       "subscriptionExclVAT": 25.0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

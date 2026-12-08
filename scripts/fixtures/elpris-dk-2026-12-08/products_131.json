@@ -1,0 +1,2218 @@
+{
+ "distributionAreaGridArea": "131",
+ "distributionAreaName": "N1 A/S",
+ "products": [
+  {
+   "id": "299",
+   "productId": 299,
+   "productVariantId": 0,
+   "name": "NRGi Time",
+   "description": "",
+   "supplier": {
+    "id": 4105,
+    "name": "NRGi Elhandel A/S - 7011 4500",
+    "logo": "_4105.jpg",
+    "type": "Elhandler",
+    "homepageUrl": "http://nrgi.dk/",
+    "cvr": "32285759"
+   },
+   "productType": {
+    "name": "Variabel",
+    "icon": "zigzag.png",
+    "description": "Variabel timepris"
+   },
+   "private1": true,
+   "business": false,
+   "billingType": "flex",
+   "fixBilling": false,
+   "flexBilling": true,
+   "offeredService": "Nej",
+   "orderUrl": "https://nrgi.dk/privat/stroem/elaftaler/nrgi-time-basis/",
+   "readmoreUrl": "https://nrgi.dk/privat/stroem/elaftaler/nrgi-time-basis/",
+   "branding": {
+    "brandings": []
+   },
+   "climate": {
+    "indication": 0,
+    "energySources": {
+     "Generel_deklaration": 1.0
+    },
+    "extraClimateActionDescription": "",
+    "sustainableEnergyLevel": 0.12
+   },
+   "service": {
+    "indication": 0,
+    "categories": []
+   },
+   "productInformation": {
+    "subscriptionBased": "Ja",
+    "binding": "Nej",
+    "priceTypeName": "Variabel"
+   },
+   "deliveryStart": "3 hverdage/arbejdsdage",
+   "deliveryEnd": "Ingen slutdato",
+   "deliveryPeriodDays": 180,
+   "totalDeliveryPeriodDays": 180,
+   "totalDeliveryPeriodDaysFromTommorow": 180,
+   "bindingPeriod": "0 mdr.",
+   "termination": "Nej",
+   "numberOfPayments": 12,
+   "paymentDescription": "Betaling månedsvis bagud for faktisk forbrug",
+   "paymentType": "Bagudbetalt",
+   "paymentMethods": [
+    {
+     "paymentMethod": 1,
+     "name": "Betalingsservice",
+     "paymentMethodFee": 0.0
+    },
+    {
+     "paymentMethod": 2,
+     "name": "Girokort",
+     "paymentMethodFee": 0.0
+    },
+    {
+     "paymentMethod": -1,
+     "name": "MobilePay"
+    }
+   ],
+   "deposit": 0.0,
+   "fees": [
+    {
+     "name": "Indbetalingskort",
+     "amountText": "49,00 Kr/Måned",
+     "amount": 49.0,
+     "tooltipKey": "feePrepay",
+     "feeIsDefaultFormat": false
+    },
+    {
+     "name": "Betalingsservice",
+     "amountText": "8,00 Kr/Måned",
+     "amount": 8.0,
+     "tooltipKey": "feePrepay",
+     "feeIsDefaultFormat": false
+    }
+   ],
+   "feeV1": 0.0,
+   "feeV2": 57.0,
+   "otherFees": [],
+   "productPrices": [
+    {
+     "subscription": 23.2,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "validFrom": "2025-11-07",
+     "validTo": "2027-07-09",
+     "lastUpdate": "2026-12-02",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 227.59,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    }
+   ],
+   "introOffer": false,
+   "feeLink": "",
+   "firstTimeDiscount": 0.0,
+   "paymentTypePrice": 0.0
+  },
+  {
+   "id": "672",
+   "productId": 672,
+   "productVariantId": 0,
+   "name": "Plus El",
+   "description": "",
+   "supplier": {
+    "id": 4117,
+    "name": "EWII Energi",
+    "logo": "_4117.jpg",
+    "type": "Elhandler",
+    "homepageUrl": "https://www.ewii.dk",
+    "cvr": "20810440"
+   },
+   "productType": {
+    "name": "Variabel",
+    "icon": "zigzag.png"
+   },
+   "private1": true,
+   "business": false,
+   "billingType": "flex",
+   "fixBilling": false,
+   "flexBilling": true,
+   "offeredService": "Nej",
+   "orderUrl": "https://www.ewii.dk/privat/el/",
+   "readmoreUrl": "https://www.ewii.dk/privat/el/",
+   "branding": {
+    "brandings": []
+   },
+   "climate": {
+    "indication": 0,
+    "energySources": {
+     "Generel_deklaration": 1.0
+    },
+    "extraClimateActionDescription": "",
+    "sustainableEnergyLevel": 0.12
+   },
+   "service": {
+    "indication": 0,
+    "categories": []
+   },
+   "productInformation": {
+    "subscriptionBased": "Ja",
+    "binding": "Nej",
+    "priceTypeName": "Variabel"
+   },
+   "deliveryStart": "7 kalenderdage",
+   "deliveryEnd": "Ingen slutdato",
+   "deliveryPeriodDays": 180,
+   "totalDeliveryPeriodDays": 180,
+   "totalDeliveryPeriodDaysFromTommorow": 180,
+   "bindingPeriod": "0 mdr.",
+   "termination": "Nej",
+   "numberOfPayments": 12,
+   "paymentDescription": "Månedlig betaling uden aconto.",
+   "paymentType": "Bagudbetalt",
+   "paymentMethods": [
+    {
+     "paymentMethod": 1,
+     "name": "Betalingsservice",
+     "paymentMethodFee": 6.5
+    },
+    {
+     "paymentMethod": 2,
+     "name": "Girokort",
+     "paymentMethodFee": 49.0
+    },
+    {
+     "paymentMethod": -1,
+     "name": "MobilePay Betalingsaftale 0 kr."
+    },
+    {
+     "paymentMethod": -1,
+     "name": "Automatisk korttræk 0 kr."
+    }
+   ],
+   "deposit": 0.0,
+   "fees": [],
+   "feeV1": 0.0,
+   "feeV2": 0.0,
+   "otherFees": [],
+   "productPrices": [
+    {
+     "subscription": 23.2,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "validFrom": "2025-12-03",
+     "validTo": "2027-06-01",
+     "lastUpdate": "2026-08-18",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 5.2,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    }
+   ],
+   "introOffer": false,
+   "feeLink": "https://www.ewii.dk/privat/kundeservice/gebyrer/",
+   "firstTimeDiscount": 0.0,
+   "paymentTypePrice": 0.0
+  },
+  {
+   "id": "655",
+   "productId": 655,
+   "productVariantId": 0,
+   "name": "SpotEl",
+   "description": "",
+   "supplier": {
+    "id": 4122,
+    "name": "Energi Fyn Handel A/S",
+    "logo": "_4122.jpg",
+    "type": "Elhandler",
+    "homepageUrl": "http://www.energifyn.dk/privat",
+    "cvr": "25664132"
+   },
+   "productType": {
+    "name": "Variabel",
+    "icon": "zigzag.png"
+   },
+   "private1": true,
+   "business": false,
+   "billingType": "flex",
+   "fixBilling": false,
+   "flexBilling": true,
+   "offeredService": "Med oprindelsesgaranti",
+   "orderUrl": "https://www.energifyn.dk/bestil/?productId=1212",
+   "readmoreUrl": "https://www.energifyn.dk/bestil/?productId=1212",
+   "branding": {
+    "brandings": []
+   },
+   "climate": {
+    "indication": 0,
+    "energySources": {
+     "Generel_deklaration": 1.0
+    },
+    "extraClimateActionDescription": "",
+    "sustainableEnergyLevel": 0.12
+   },
+   "service": {
+    "indication": 0,
+    "categories": []
+   },
+   "productInformation": {
+    "subscriptionBased": "Ja",
+    "binding": "Nej",
+    "priceTypeName": "Variabel"
+   },
+   "deliveryStart": "7 kalenderdage",
+   "deliveryEnd": "Ingen slutdato",
+   "deliveryPeriodDays": 180,
+   "totalDeliveryPeriodDays": 180,
+   "totalDeliveryPeriodDaysFromTommorow": 180,
+   "bindingPeriod": "0 mdr.",
+   "termination": "Ja. Hos Energi Fyn er der ingen binding for SpotEl",
+   "numberOfPayments": 12,
+   "paymentType": "Bagudbetalt",
+   "paymentMethods": [
+    {
+     "paymentMethod": 1,
+     "name": "Betalingsservice",
+     "paymentMethodFee": 7.79
+    },
+    {
+     "paymentMethod": 2,
+     "name": "Girokort",
+     "paymentMethodFee": 50.0
+    },
+    {
+     "paymentMethod": 3,
+     "name": "Bankoverførsel",
+     "paymentMethodFee": 0.0
+    },
+    {
+     "paymentMethod": -1,
+     "name": "E-mailfakturering"
+    }
+   ],
+   "deposit": 0.0,
+   "fees": [],
+   "feeV1": 0.0,
+   "feeV2": 0.0,
+   "otherFees": [],
+   "productPrices": [
+    {
+     "subscription": 16.0,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "validFrom": "2025-08-01",
+     "validTo": "2099-12-31",
+     "lastUpdate": "2026-10-14",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 11.2,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    }
+   ],
+   "introOffer": false,
+   "feeLink": "https://www.energifyn.dk/kundeservice/regning/faq-regning/hvilke-gebyrer-og-afgifter-opkraever-energi-fyn/?from=search",
+   "firstTimeDiscount": 0.0,
+   "paymentTypePrice": 0.0
+  },
+  {
+   "id": "404",
+   "productId": 404,
+   "productVariantId": 0,
+   "name": "NemEL",
+   "description": "",
+   "supplier": {
+    "id": 4165,
+    "name": "ModstrømDanmarkA/S",
+    "logo": "_4165.jpg",
+    "type": "Elhandler",
+    "homepageUrl": "https://www.modstroem.dk/",
+    "cvr": "33884788"
+   },
+   "productType": {
+    "name": "Variabel",
+    "icon": "zigzag.png"
+   },
+   "private1": true,
+   "business": false,
+   "billingType": "flex",
+   "fixBilling": false,
+   "flexBilling": true,
+   "offeredService": "Nej",
+   "orderUrl": "https://www.modstroem.dk/privat/bliv-kunde-nemel/?utm_source=elpris",
+   "readmoreUrl": "https://www.modstroem.dk/privat/bliv-kunde-nemel/?utm_source=elpris",
+   "branding": {
+    "brandings": []
+   },
+   "climate": {
+    "indication": 0,
+    "energySources": {
+     "Generel_deklaration": 1.0
+    },
+    "extraClimateActionDescription": "",
+    "sustainableEnergyLevel": 0.12
+   },
+   "service": {
+    "indication": 0,
+    "categories": []
+   },
+   "productInformation": {
+    "subscriptionBased": "Ja",
+    "binding": "Nej",
+    "priceTypeName": "Variabel"
+   },
+   "deliveryStart": "Løbende måned + 30 dage",
+   "deliveryEnd": "Ingen slutdato",
+   "deliveryPeriodDays": 180,
+   "totalDeliveryPeriodDays": 180,
+   "totalDeliveryPeriodDaysFromTommorow": 180,
+   "bindingPeriod": "0 mdr.",
+   "termination": "Nej",
+   "numberOfPayments": 12,
+   "paymentType": "Forudbetalt",
+   "paymentMethods": [
+    {
+     "paymentMethod": 1,
+     "name": "Betalingsservice",
+     "paymentMethodFee": 7.96
+    },
+    {
+     "paymentMethod": 2,
+     "name": "Girokort",
+     "paymentMethodFee": 40.0
+    },
+    {
+     "paymentMethod": -1,
+     "name": "Betalingskort"
+    }
+   ],
+   "deposit": 0.0,
+   "fees": [],
+   "feeV1": 0.0,
+   "feeV2": 0.0,
+   "otherFees": [],
+   "productPrices": [
+    {
+     "subscription": 8.0,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "validFrom": "2024-04-29",
+     "validTo": "2029-04-26",
+     "lastUpdate": "2025-09-15",
+     "matrix": [],
+     "otherDays": [
+      {
+       "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+       ],
+       "matrix": [
+        {
+         "hoursFrom": 0,
+         "hoursTo": 24,
+         "volumeFrom": 0,
+         "volumeTo": 999999,
+         "amount": 4.0,
+         "monday": true,
+         "tuesday": true,
+         "wednesday": true,
+         "thursday": true,
+         "friday": true,
+         "saturday": true,
+         "sunday": true
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "introOffer": false,
+   "feeLink": "",
+   "firstTimeDiscount": 0.0,
+   "paymentTypePrice": 0.0
+  },
+  {
+   "id": "5119",
+   "productId": 5119,
+   "productVariantId": 0,
+   "name": "SpotEl",
+   "description": "",
+   "supplier": {
+    "id": 4122,
+    "name": "Energi Fyn Handel A/S",
+    "logo": "_4122.jpg",
+    "type": "Elhandler",
+    "homepageUrl": "http://www.energifyn.dk/privat",
+    "cvr": "25664132"
+   },
+   "productType": {
+    "name": "Variabel",
+    "icon": "zigzag.png"
+   },
+   "private1": true,
+   "business": false,
+   "billingType": "flex",
+   "fixBilling": false,
+   "flexBilling": true,
+   "offeredService": "Nej",
+   "orderUrl": "https://www.energifyn.dk/bestil/?productId=9",
+   "readmoreUrl": "https://www.energifyn.dk/bestil/?productId=9",
+   "branding": {
+    "brandings": []
+   },
+   "climate": {
+    "indication": 0,
+    "energySources": {
+     "Generel_deklaration": 1.0
+    },
+    "extraClimateActionDescription": "",
+    "sustainableEnergyLevel": 0.12
+   },
+   "service": {
+    "indication": 0,
+    "categories": []
+   },
+   "productInformation": {
+    "subscriptionBased": "Ja",
+    "binding": "Nej",
+    "priceTypeName": "Variabel"
+   },
+   "deliveryStart": "7 kalenderdage",
+   "deliveryEnd": "Ingen slutdato",
+   "deliveryPeriodDays": 180,
+   "totalDeliveryPeriodDays": 180,
+   "totalDeliveryPeriodDaysFromTommorow": 180,
+   "bindingPeriod": "0 mdr.",
+   "termination": "Ja. Hos Energi Fyn er der ingen binding for SpotEl",
+   "numberOfPayments": 4,
+   "paymentType": "Forudbetalt",
+   "paymentMethods": [
+    {
+     "paymentMethod": 1,
+     "name": "Betalingsservice",
+     "paymentMethodFee": 7.79
+    },
+    {
+     "paymentMethod": 2,
+     "name": "Girokort",
+     "paymentMethodFee": 50.0
+    },
+    {
+     "paymentMethod": 3,
+     "name": "Bankoverførsel",
+     "paymentMethodFee": 0.0
+    },
+    {
+     "paymentMethod": -1,
+     "name": "E-mailfakturering"
+    }
+   ],
+   "deposit": 0.0,
+   "fees": [],
+   "feeV1": 0.0,
+   "feeV2": 0.0,
+   "otherFees": [],
+   "productPrices": [
+    {
+     "subscription": 16.0,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "validFrom": "2021-08-01",
+     "validTo": "2099-12-31",
+     "lastUpdate": "2026-10-14",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 8.0,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    }
+   ],
+   "introOffer": false,
+   "feeLink": "https://www.energifyn.dk/kundeservice/regning/faq-regning/hvilke-gebyrer-og-afgifter-opkraever-energi-fyn/?from=search",
+   "firstTimeDiscount": 0.0,
+   "paymentTypePrice": 0.0
+  },
+  {
+   "id": "418",
+   "productId": 418,
+   "productVariantId": 0,
+   "name": "SpotEL Premium",
+   "description": "",
+   "supplier": {
+    "id": 4165,
+    "name": "ModstrømDanmarkA/S",
+    "logo": "_4165.jpg",
+    "type": "Elhandler",
+    "homepageUrl": "https://www.modstroem.dk/",
+    "cvr": "33884788"
+   },
+   "productType": {
+    "name": "Variabel",
+    "icon": "zigzag.png"
+   },
+   "private1": true,
+   "business": true,
+   "billingType": "flex",
+   "fixBilling": false,
+   "flexBilling": true,
+   "offeredService": "Nej",
+   "orderUrl": "",
+   "readmoreUrl": "",
+   "branding": {
+    "brandings": []
+   },
+   "climate": {
+    "indication": 0,
+    "energySources": {
+     "Generel_deklaration": 1.0
+    },
+    "extraClimateActionDescription": "",
+    "sustainableEnergyLevel": 0.12
+   },
+   "service": {
+    "indication": 0,
+    "categories": []
+   },
+   "productInformation": {
+    "subscriptionBased": "Ja",
+    "binding": "Nej",
+    "priceTypeName": "Variabel"
+   },
+   "deliveryStart": "Løbende måned + 30 dage",
+   "deliveryEnd": "Ingen slutdato",
+   "deliveryPeriodDays": 180,
+   "totalDeliveryPeriodDays": 180,
+   "totalDeliveryPeriodDaysFromTommorow": 180,
+   "bindingPeriod": "0 mdr.",
+   "termination": "Nej",
+   "numberOfPayments": 12,
+   "paymentType": "Forudbetalt",
+   "paymentMethods": [
+    {
+     "paymentMethod": 1,
+     "name": "Betalingsservice",
+     "paymentMethodFee": 7.96
+    },
+    {
+     "paymentMethod": 2,
+     "name": "Girokort",
+     "paymentMethodFee": 40.0
+    },
+    {
+     "paymentMethod": -1,
+     "name": "Betalingskort"
+    }
+   ],
+   "deposit": 0.0,
+   "fees": [],
+   "feeV1": 0.0,
+   "feeV2": 0.0,
+   "otherFees": [],
+   "productPrices": [
+    {
+     "subscription": 71.2,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "validFrom": "2024-01-01",
+     "validTo": "2030-05-01",
+     "lastUpdate": "2025-09-15",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 17,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 8.8,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      },
+      {
+       "hoursFrom": 17,
+       "hoursTo": 21,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 40.0,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      },
+      {
+       "hoursFrom": 21,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 8.8,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    }
+   ],
+   "introOffer": false,
+   "feeLink": "",
+   "firstTimeDiscount": 0.0,
+   "paymentTypePrice": 0.0
+  },
+  {
+   "id": "656",
+   "productId": 656,
+   "productVariantId": 0,
+   "name": "SpotEl",
+   "description": "",
+   "supplier": {
+    "id": 4122,
+    "name": "Energi Fyn Handel A/S",
+    "logo": "_4122.jpg",
+    "type": "Elhandler",
+    "homepageUrl": "http://www.energifyn.dk/privat",
+    "cvr": "25664132"
+   },
+   "productType": {
+    "name": "Variabel",
+    "icon": "zigzag.png"
+   },
+   "private1": true,
+   "business": false,
+   "billingType": "flex",
+   "fixBilling": false,
+   "flexBilling": true,
+   "offeredService": "Med oprindelsesgaranti",
+   "orderUrl": "https://www.energifyn.dk/bestil/?productId=1212",
+   "readmoreUrl": "https://www.energifyn.dk/bestil/?productId=1212",
+   "branding": {
+    "brandings": []
+   },
+   "climate": {
+    "indication": 0,
+    "energySources": {
+     "Generel_deklaration": 1.0
+    },
+    "extraClimateActionDescription": "",
+    "sustainableEnergyLevel": 0.12
+   },
+   "service": {
+    "indication": 0,
+    "categories": []
+   },
+   "productInformation": {
+    "subscriptionBased": "Ja",
+    "binding": "Nej",
+    "priceTypeName": "Variabel"
+   },
+   "deliveryStart": "7 kalenderdage",
+   "deliveryEnd": "Ingen slutdato",
+   "deliveryPeriodDays": 180,
+   "totalDeliveryPeriodDays": 180,
+   "totalDeliveryPeriodDaysFromTommorow": 180,
+   "bindingPeriod": "0 mdr.",
+   "termination": "Ja. Hos Energi Fyn er der ingen binding for SpotEl",
+   "numberOfPayments": 4,
+   "paymentType": "Forudbetalt",
+   "paymentMethods": [
+    {
+     "paymentMethod": 1,
+     "name": "Betalingsservice",
+     "paymentMethodFee": 7.79
+    },
+    {
+     "paymentMethod": 2,
+     "name": "Girokort",
+     "paymentMethodFee": 50.0
+    },
+    {
+     "paymentMethod": 3,
+     "name": "Bankoverførsel",
+     "paymentMethodFee": 0.0
+    },
+    {
+     "paymentMethod": -1,
+     "name": "E-mailfakturering"
+    }
+   ],
+   "deposit": 0.0,
+   "fees": [],
+   "feeV1": 0.0,
+   "feeV2": 0.0,
+   "otherFees": [],
+   "productPrices": [
+    {
+     "subscription": 16.0,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "validFrom": "2025-08-01",
+     "validTo": "2099-12-31",
+     "lastUpdate": "2026-10-14",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 11.2,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    }
+   ],
+   "introOffer": false,
+   "feeLink": "https://www.energifyn.dk/kundeservice/regning/faq-regning/hvilke-gebyrer-og-afgifter-opkraever-energi-fyn/?from=search",
+   "firstTimeDiscount": 0.0,
+   "paymentTypePrice": 0.0
+  },
+  {
+   "id": "564",
+   "productId": 564,
+   "productVariantId": 0,
+   "name": "SpotEl",
+   "description": "",
+   "supplier": {
+    "id": 4122,
+    "name": "Energi Fyn Handel A/S",
+    "logo": "_4122.jpg",
+    "type": "Elhandler",
+    "homepageUrl": "http://www.energifyn.dk/privat",
+    "cvr": "25664132"
+   },
+   "productType": {
+    "name": "Variabel",
+    "icon": "zigzag.png"
+   },
+   "private1": true,
+   "business": false,
+   "billingType": "flex",
+   "fixBilling": false,
+   "flexBilling": true,
+   "offeredService": "Nej",
+   "orderUrl": "https://www.energifyn.dk/bestil/?productId=9",
+   "readmoreUrl": "https://www.energifyn.dk/bestil/?productId=9",
+   "branding": {
+    "brandings": []
+   },
+   "climate": {
+    "indication": 0,
+    "energySources": {
+     "Generel_deklaration": 1.0
+    },
+    "extraClimateActionDescription": "",
+    "sustainableEnergyLevel": 0.12
+   },
+   "service": {
+    "indication": 0,
+    "categories": []
+   },
+   "productInformation": {
+    "subscriptionBased": "Ja",
+    "binding": "Nej",
+    "priceTypeName": "Variabel"
+   },
+   "deliveryStart": "7 kalenderdage",
+   "deliveryEnd": "Ingen slutdato",
+   "deliveryPeriodDays": 180,
+   "totalDeliveryPeriodDays": 180,
+   "totalDeliveryPeriodDaysFromTommorow": 180,
+   "bindingPeriod": "0 mdr.",
+   "termination": "Ja. Hos Energi Fyn er der ingen binding for SpotEl",
+   "numberOfPayments": 12,
+   "paymentType": "Bagudbetalt",
+   "paymentMethods": [
+    {
+     "paymentMethod": 1,
+     "name": "Betalingsservice",
+     "paymentMethodFee": 7.79
+    },
+    {
+     "paymentMethod": 2,
+     "name": "Girokort",
+     "paymentMethodFee": 50.0
+    },
+    {
+     "paymentMethod": 3,
+     "name": "Bankoverførsel",
+     "paymentMethodFee": 0.0
+    },
+    {
+     "paymentMethod": -1,
+     "name": "E-mailfakturering"
+    }
+   ],
+   "deposit": 0.0,
+   "fees": [],
+   "feeV1": 0.0,
+   "feeV2": 0.0,
+   "otherFees": [],
+   "productPrices": [
+    {
+     "subscription": 16.0,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "validFrom": "2020-12-18",
+     "validTo": "2099-12-31",
+     "lastUpdate": "2026-10-14",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 8.0,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    }
+   ],
+   "introOffer": false,
+   "feeLink": "https://www.energifyn.dk/kundeservice/regning/faq-regning/hvilke-gebyrer-og-afgifter-opkraever-energi-fyn/?from=search",
+   "firstTimeDiscount": 0.0,
+   "paymentTypePrice": 0.0
+  },
+  {
+   "id": "616",
+   "productId": 616,
+   "productVariantId": 0,
+   "name": "FlexEnergi",
+   "description": "",
+   "supplier": {
+    "id": 4112,
+    "name": "AndelEnergi",
+    "logo": "_4112.png",
+    "type": "Elhandler",
+    "homepageUrl": "https://andelenergi.dk/",
+    "cvr": "24213528"
+   },
+   "productType": {
+    "name": "Variabel",
+    "icon": "zigzag.png"
+   },
+   "private1": true,
+   "business": false,
+   "billingType": "flex",
+   "fixBilling": false,
+   "flexBilling": true,
+   "offeredService": "Nej",
+   "orderUrl": "https://andelenergi.dk/el/flexenergi/el-flexenergi-formular/",
+   "readmoreUrl": "https://andelenergi.dk/el/flexenergi/el-flexenergi-formular/",
+   "branding": {
+    "brandings": []
+   },
+   "climate": {
+    "indication": 0,
+    "energySources": {
+     "Generel_deklaration": 1.0
+    },
+    "extraClimateActionDescription": "",
+    "sustainableEnergyLevel": 0.12
+   },
+   "service": {
+    "indication": 0,
+    "categories": []
+   },
+   "productInformation": {
+    "subscriptionBased": "Ja",
+    "binding": "Nej",
+    "priceTypeName": "Variabel"
+   },
+   "deliveryStart": "15 hverdage/arbejdsdage",
+   "deliveryEnd": "Ingen slutdato",
+   "deliveryPeriodDays": 180,
+   "totalDeliveryPeriodDays": 180,
+   "totalDeliveryPeriodDaysFromTommorow": 180,
+   "bindingPeriod": "0 mdr.",
+   "termination": "Nej",
+   "numberOfPayments": 12,
+   "paymentDescription": "Månedsbetaling – betal først for din strøm, når du har brugt den",
+   "paymentType": "Bagudbetalt",
+   "paymentMethods": [
+    {
+     "paymentMethod": 1,
+     "name": "Betalingsservice",
+     "paymentMethodFee": 6.4
+    },
+    {
+     "paymentMethod": 2,
+     "name": "Girokort",
+     "paymentMethodFee": 39.2
+    },
+    {
+     "paymentMethod": -1,
+     "name": "MobilePay"
+    }
+   ],
+   "deposit": 0.0,
+   "fees": [],
+   "feeV1": 0.0,
+   "feeV2": 0.0,
+   "otherFees": [],
+   "productPrices": [
+    {
+     "subscription": 16.0,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "validFrom": "2026-07-01",
+     "validTo": "2026-12-31",
+     "lastUpdate": "2026-11-30",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 11.71,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    }
+   ],
+   "introOffer": false,
+   "feeLink": "",
+   "firstTimeDiscount": 0.0,
+   "paymentTypePrice": 0.0
+  },
+  {
+   "id": "551",
+   "productId": 551,
+   "productVariantId": 0,
+   "name": "FlexEl",
+   "description": "",
+   "supplier": {
+    "id": 4111,
+    "name": "NorlysEnergiA/S",
+    "logo": "_4111.png",
+    "type": "Elhandler",
+    "homepageUrl": "https://www.norlys.dk",
+    "cvr": "25118359"
+   },
+   "productType": {
+    "name": "Variabel",
+    "icon": "zigzag.png"
+   },
+   "private1": true,
+   "business": false,
+   "billingType": "flex",
+   "fixBilling": false,
+   "flexBilling": true,
+   "offeredService": "Nej",
+   "orderUrl": "https://norlys.dk/el/flexel/?utm_source=elpris.dk&utm_medium=referral",
+   "readmoreUrl": "https://norlys.dk/el/flexel/?utm_source=elpris.dk&utm_medium=referral",
+   "branding": {
+    "brandings": []
+   },
+   "climate": {
+    "indication": 0,
+    "energySources": {
+     "Generel_deklaration": 1.0
+    },
+    "extraClimateActionDescription": "",
+    "sustainableEnergyLevel": 0.12
+   },
+   "service": {
+    "indication": 0,
+    "categories": []
+   },
+   "productInformation": {
+    "subscriptionBased": "Ja",
+    "binding": "Nej",
+    "priceTypeName": "Variabel"
+   },
+   "deliveryStart": "7 kalenderdage",
+   "deliveryEnd": "Ingen slutdato",
+   "deliveryPeriodDays": 180,
+   "totalDeliveryPeriodDays": 180,
+   "totalDeliveryPeriodDaysFromTommorow": 180,
+   "bindingPeriod": "0 mdr.",
+   "termination": "Nej",
+   "numberOfPayments": 12,
+   "paymentDescription": "Månedsregning for faktisk forbrug",
+   "paymentType": "Bagudbetalt",
+   "paymentMethods": [
+    {
+     "paymentMethod": 1,
+     "name": "Betalingsservice",
+     "paymentMethodFee": 6.75
+    },
+    {
+     "paymentMethod": 2,
+     "name": "Girokort",
+     "paymentMethodFee": 49.0
+    },
+    {
+     "paymentMethod": -1,
+     "name": "Automatisk kortbetaling 0 kr."
+    }
+   ],
+   "deposit": 0.0,
+   "fees": [],
+   "feeV1": 0.0,
+   "feeV2": 0.0,
+   "otherFees": [],
+   "productPrices": [
+    {
+     "subscription": 23.2,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "validFrom": "2025-09-01",
+     "validTo": "2030-09-30",
+     "lastUpdate": "2026-07-01",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 7.76,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    }
+   ],
+   "introOffer": false,
+   "firstTimeDiscount": 600.0,
+   "paymentTypePrice": 0.0
+  },
+  {
+   "id": "674",
+   "productId": 674,
+   "productVariantId": 0,
+   "name": "Basis El",
+   "description": "",
+   "supplier": {
+    "id": 4117,
+    "name": "EWII Energi",
+    "logo": "_4117.jpg",
+    "type": "Elhandler",
+    "homepageUrl": "https://www.ewii.dk",
+    "cvr": "20810440"
+   },
+   "productType": {
+    "name": "Variabel",
+    "icon": "zigzag.png"
+   },
+   "private1": true,
+   "business": false,
+   "billingType": "flex",
+   "fixBilling": false,
+   "flexBilling": true,
+   "offeredService": "Nej",
+   "orderUrl": "https://www.ewii.dk/privat/el/",
+   "readmoreUrl": "https://www.ewii.dk/privat/el/",
+   "branding": {
+    "brandings": []
+   },
+   "climate": {
+    "indication": 0,
+    "energySources": {
+     "Generel_deklaration": 1.0
+    },
+    "extraClimateActionDescription": "",
+    "sustainableEnergyLevel": 0.12
+   },
+   "service": {
+    "indication": 0,
+    "categories": []
+   },
+   "productInformation": {
+    "subscriptionBased": "Nej",
+    "binding": "Nej",
+    "priceTypeName": "Variabel"
+   },
+   "deliveryStart": "7 kalenderdage",
+   "deliveryEnd": "Ingen slutdato",
+   "deliveryPeriodDays": 180,
+   "totalDeliveryPeriodDays": 180,
+   "totalDeliveryPeriodDaysFromTommorow": 180,
+   "bindingPeriod": "0 mdr.",
+   "termination": "Nej",
+   "numberOfPayments": 12,
+   "paymentDescription": "Månedlig betaling uden aconto.",
+   "paymentType": "Bagudbetalt",
+   "paymentMethods": [
+    {
+     "paymentMethod": 1,
+     "name": "Betalingsservice",
+     "paymentMethodFee": 6.5
+    },
+    {
+     "paymentMethod": 2,
+     "name": "Girokort",
+     "paymentMethodFee": 49.0
+    },
+    {
+     "paymentMethod": -1,
+     "name": "MobilePay Betalingsaftale 0 kr."
+    },
+    {
+     "paymentMethod": -1,
+     "name": "Automatisk korttræk 0 kr."
+    }
+   ],
+   "deposit": 0.0,
+   "fees": [],
+   "feeV1": 0.0,
+   "feeV2": 0.0,
+   "otherFees": [],
+   "productPrices": [
+    {
+     "subscription": 0.0,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "validFrom": "2026-07-01",
+     "validTo": "2028-05-31",
+     "lastUpdate": "2026-08-18",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 13.2,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    }
+   ],
+   "introOffer": false,
+   "feeLink": "https://www.ewii.dk/privat/kundeservice/gebyrer/",
+   "firstTimeDiscount": 0.0,
+   "paymentTypePrice": 0.0
+  },
+  {
+   "id": "745",
+   "productId": 745,
+   "productVariantId": 0,
+   "name": "FleksibEl højt forbrug",
+   "description": "",
+   "supplier": {
+    "id": 4122,
+    "name": "Energi Fyn Handel A/S",
+    "logo": "_4122.jpg",
+    "type": "Elhandler",
+    "homepageUrl": "http://www.energifyn.dk/privat",
+    "cvr": "25664132"
+   },
+   "productType": {
+    "name": "Variabel",
+    "icon": "zigzag.png"
+   },
+   "private1": true,
+   "business": false,
+   "billingType": "flex",
+   "fixBilling": false,
+   "flexBilling": true,
+   "offeredService": "Nej",
+   "orderUrl": "https://www.energifyn.dk/bestil/?productId=1283",
+   "readmoreUrl": "https://www.energifyn.dk/bestil/?productId=1283",
+   "branding": {
+    "brandings": []
+   },
+   "climate": {
+    "indication": 0,
+    "energySources": {
+     "Generel_deklaration": 1.0
+    },
+    "extraClimateActionDescription": "",
+    "sustainableEnergyLevel": 0.12
+   },
+   "service": {
+    "indication": 0,
+    "categories": []
+   },
+   "productInformation": {
+    "subscriptionBased": "Ja",
+    "binding": "Nej",
+    "priceTypeName": "Variabel"
+   },
+   "deliveryStart": "7 kalenderdage",
+   "deliveryEnd": "Ingen slutdato",
+   "deliveryPeriodDays": 180,
+   "totalDeliveryPeriodDays": 180,
+   "totalDeliveryPeriodDaysFromTommorow": 180,
+   "bindingPeriod": "0 mdr.",
+   "termination": "Nej",
+   "numberOfPayments": 12,
+   "paymentType": "Bagudbetalt",
+   "paymentMethods": [
+    {
+     "paymentMethod": 1,
+     "name": "Betalingsservice",
+     "paymentMethodFee": 7.79
+    },
+    {
+     "paymentMethod": 2,
+     "name": "Girokort",
+     "paymentMethodFee": 50.0
+    },
+    {
+     "paymentMethod": 3,
+     "name": "Bankoverførsel",
+     "paymentMethodFee": 0.0
+    },
+    {
+     "paymentMethod": -1,
+     "name": "E-mailfakturering"
+    }
+   ],
+   "deposit": 0.0,
+   "fees": [],
+   "feeV1": 0.0,
+   "feeV2": 0.0,
+   "otherFees": [],
+   "productPrices": [
+    {
+     "subscription": 47.2,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "validFrom": "2026-08-01",
+     "validTo": "2099-12-31",
+     "lastUpdate": "2026-08-24",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 14999,
+       "volumeTo": 999999,
+       "amount": 7.0,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      },
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 14999,
+       "amount": 0.0,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    }
+   ],
+   "introOffer": false,
+   "feeLink": "https://cdn.energifyn.dk/media/c30c1juj/leveringsbetingelser-ef-el-privat.pdf",
+   "firstTimeDiscount": 0.0,
+   "paymentTypePrice": 0.0
+  },
+  {
+   "id": "634",
+   "productId": 634,
+   "productVariantId": 0,
+   "name": "Strøm til indkøbspris",
+   "description": "",
+   "supplier": {
+    "id": 122,
+    "name": "AltidEnergi",
+    "logo": "_122.png",
+    "type": "Elhandler",
+    "homepageUrl": "https://altidenergi.dk/",
+    "cvr": "44373580"
+   },
+   "productType": {
+    "name": "Variabel",
+    "icon": "zigzag.png"
+   },
+   "private1": false,
+   "business": true,
+   "billingType": "flex",
+   "fixBilling": false,
+   "flexBilling": true,
+   "offeredService": "Nej",
+   "orderUrl": "https://tilmeld.altidenergi.dk/signup/elpakker-erhverv",
+   "readmoreUrl": "https://altidenergi.dk/el-til-erhverv/",
+   "branding": {
+    "brandings": []
+   },
+   "climate": {
+    "indication": 0,
+    "energySources": {
+     "Generel_deklaration": 1.0
+    },
+    "extraClimateActionDescription": "",
+    "sustainableEnergyLevel": 0.12
+   },
+   "service": {
+    "indication": 0,
+    "categories": []
+   },
+   "productInformation": {
+    "subscriptionBased": "Ja",
+    "binding": "Nej",
+    "priceTypeName": "Variabel"
+   },
+   "deliveryStart": "20 hverdage/arbejdsdage",
+   "deliveryEnd": "Ingen slutdato",
+   "deliveryPeriodDays": 180,
+   "totalDeliveryPeriodDays": 180,
+   "totalDeliveryPeriodDaysFromTommorow": 180,
+   "bindingPeriod": "0 mdr.",
+   "termination": "Nej",
+   "numberOfPayments": 12,
+   "paymentType": "Forudbetalt",
+   "paymentMethods": [
+    {
+     "paymentMethod": 1,
+     "name": "Betalingsservice",
+     "paymentMethodFee": 0.0
+    }
+   ],
+   "deposit": 0.0,
+   "fees": [],
+   "feeV1": 0.0,
+   "feeV2": 0.0,
+   "otherFees": [],
+   "productPrices": [
+    {
+     "subscription": 18.0,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "minimumConsumption": 1,
+     "maximumConsumption": 5000,
+     "validFrom": "2024-05-29",
+     "validTo": "2040-05-31",
+     "lastUpdate": "2025-10-08",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 0.0,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    },
+    {
+     "subscription": 38.0,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "minimumConsumption": 5001,
+     "maximumConsumption": 8000,
+     "validFrom": "2024-05-29",
+     "validTo": "2040-05-31",
+     "lastUpdate": "2025-10-08",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 0.0,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    },
+    {
+     "subscription": 58.0,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "minimumConsumption": 8001,
+     "maximumConsumption": 12000,
+     "validFrom": "2024-05-29",
+     "validTo": "2040-05-31",
+     "lastUpdate": "2025-10-08",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 0.0,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    },
+    {
+     "subscription": 98.0,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "minimumConsumption": 12001,
+     "maximumConsumption": 20000,
+     "validFrom": "2024-05-29",
+     "validTo": "2040-05-31",
+     "lastUpdate": "2025-10-08",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 0.0,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    },
+    {
+     "subscription": 127.0,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "minimumConsumption": 20001,
+     "maximumConsumption": 25000,
+     "validFrom": "2024-05-29",
+     "validTo": "2040-05-31",
+     "lastUpdate": "2025-10-08",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 0.0,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    },
+    {
+     "subscription": 156.0,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "minimumConsumption": 25001,
+     "maximumConsumption": 30000,
+     "validFrom": "2024-05-29",
+     "validTo": "2040-05-31",
+     "lastUpdate": "2025-10-08",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 0.0,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    },
+    {
+     "subscription": 185.0,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "minimumConsumption": 30001,
+     "maximumConsumption": 35000,
+     "validFrom": "2024-05-29",
+     "validTo": "2040-05-31",
+     "lastUpdate": "2025-10-08",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 0.0,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    },
+    {
+     "subscription": 214.0,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "minimumConsumption": 35001,
+     "maximumConsumption": 40000,
+     "validFrom": "2024-05-29",
+     "validTo": "2040-05-31",
+     "lastUpdate": "2025-10-08",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 0.0,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    },
+    {
+     "subscription": 243.0,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "minimumConsumption": 40001,
+     "maximumConsumption": 45000,
+     "validFrom": "2024-05-29",
+     "validTo": "2040-05-31",
+     "lastUpdate": "2025-10-08",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 0.0,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    },
+    {
+     "subscription": 272.0,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "minimumConsumption": 45001,
+     "maximumConsumption": 50000,
+     "validFrom": "2024-05-29",
+     "validTo": "2040-05-31",
+     "lastUpdate": "2025-10-08",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 0.0,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    },
+    {
+     "subscription": 301.0,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "minimumConsumption": 50001,
+     "maximumConsumption": 55000,
+     "validFrom": "2024-05-29",
+     "validTo": "2040-05-31",
+     "lastUpdate": "2025-10-08",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 0.0,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    },
+    {
+     "subscription": 330.0,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "minimumConsumption": 55001,
+     "maximumConsumption": 60000,
+     "validFrom": "2024-05-29",
+     "validTo": "2040-05-31",
+     "lastUpdate": "2025-10-08",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 0.0,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    },
+    {
+     "subscription": 359.0,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "minimumConsumption": 60001,
+     "maximumConsumption": 65000,
+     "validFrom": "2024-05-29",
+     "validTo": "2040-05-31",
+     "lastUpdate": "2025-10-08",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 0.0,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    },
+    {
+     "subscription": 388.0,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "minimumConsumption": 65001,
+     "maximumConsumption": 70000,
+     "validFrom": "2024-05-29",
+     "validTo": "2040-05-31",
+     "lastUpdate": "2025-10-08",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 0.0,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    },
+    {
+     "subscription": 417.0,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "minimumConsumption": 70001,
+     "maximumConsumption": 75000,
+     "validFrom": "2024-05-29",
+     "validTo": "2040-05-31",
+     "lastUpdate": "2025-10-08",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 0.0,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    },
+    {
+     "subscription": 562.0,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "minimumConsumption": 95001,
+     "maximumConsumption": 100000,
+     "validFrom": "2024-05-29",
+     "validTo": "2040-05-31",
+     "lastUpdate": "2025-10-08",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 0.0,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    },
+    {
+     "subscription": 504.0,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "minimumConsumption": 85001,
+     "maximumConsumption": 90000,
+     "validFrom": "2024-05-29",
+     "validTo": "2040-05-31",
+     "lastUpdate": "2025-10-08",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 0.0,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    },
+    {
+     "subscription": 533.0,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "minimumConsumption": 90001,
+     "maximumConsumption": 95000,
+     "validFrom": "2024-05-29",
+     "validTo": "2040-05-31",
+     "lastUpdate": "2025-10-08",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 0.0,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    }
+   ],
+   "introOffer": false,
+   "firstTimeDiscount": 0.0,
+   "paymentTypePrice": 0.0
+  },
+  {
+   "id": "625",
+   "productId": 625,
+   "productVariantId": 0,
+   "name": "go erhverv energi",
+   "description": "",
+   "supplier": {
+    "id": 4251,
+    "name": "goenergiA/S",
+    "logo": "_4251.png",
+    "type": "Elhandler",
+    "homepageUrl": "https://go-energi.dk/",
+    "cvr": "36031204"
+   },
+   "productType": {
+    "name": "Variabel",
+    "icon": "zigzag.png"
+   },
+   "private1": false,
+   "business": true,
+   "billingType": "flex",
+   "fixBilling": false,
+   "flexBilling": true,
+   "offeredService": "Nej",
+   "orderUrl": "https://go-energi.dk/elprodukter/til-erhverv/maanedsafregning/bestil-goerhverv-energi",
+   "readmoreUrl": "https://go-energi.dk/elprodukter/til-erhverv/maanedsafregning/bestil-goerhverv-energi",
+   "branding": {
+    "brandings": []
+   },
+   "climate": {
+    "indication": 0,
+    "energySources": {
+     "Generel_deklaration": 1.0
+    },
+    "extraClimateActionDescription": "",
+    "sustainableEnergyLevel": 0.12
+   },
+   "service": {
+    "indication": 0,
+    "categories": []
+   },
+   "productInformation": {
+    "subscriptionBased": "Ja",
+    "binding": "Nej",
+    "priceTypeName": "Variabel"
+   },
+   "deliveryStart": "7 kalenderdage",
+   "deliveryEnd": "Ingen slutdato",
+   "deliveryPeriodDays": 180,
+   "totalDeliveryPeriodDays": 180,
+   "totalDeliveryPeriodDaysFromTommorow": 180,
+   "bindingPeriod": "0 mdr.",
+   "termination": "Nej",
+   "numberOfPayments": 12,
+   "paymentType": "Bagudbetalt",
+   "paymentMethods": [
+    {
+     "paymentMethod": 1,
+     "name": "Betalingsservice",
+     "paymentMethodFee": 0.0
+    },
+    {
+     "paymentMethod": 2,
+     "name": "Girokort",
+     "paymentMethodFee": 0.0
+    },
+    {
+     "paymentMethod": 3,
+     "name": "Bankoverførsel",
+     "paymentMethodFee": 0.0
+    },
+    {
+     "paymentMethod": -1,
+     "name": "MobilePay 0 kr."
+    },
+    {
+     "paymentMethod": -1,
+     "name": "Kreditkort 0 kr."
+    }
+   ],
+   "deposit": 0.0,
+   "fees": [
+    {
+     "name": "Balancetarif",
+     "amountText": "0,50 øre/kWh",
+     "amount": 0.5,
+     "tooltipKey": "feePrepay",
+     "feeIsDefaultFormat": true
+    }
+   ],
+   "feeV1": 0.5,
+   "feeV2": 0.0,
+   "otherFees": [],
+   "productPrices": [
+    {
+     "subscription": 12.0,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": true,
+     "validFrom": "2026-10-09",
+     "validTo": "2999-12-31",
+     "lastUpdate": "2026-10-11",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 4.0,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    }
+   ],
+   "introOffer": false,
+   "feeLink": "",
+   "firstTimeDiscount": 0.0,
+   "paymentTypePrice": 0.0
+  },
+  {
+   "id": "577",
+   "productId": 577,
+   "productVariantId": 0,
+   "name": "MånedsEnergi",
+   "description": "",
+   "supplier": {
+    "id": 4108,
+    "name": "BornholmsEnergiA/S",
+    "logo": "_4108.png",
+    "type": "Elhandler",
+    "homepageUrl": "http://www.beof.dk/",
+    "cvr": "25794206"
+   },
+   "productType": {
+    "name": "Fast",
+    "icon": "line.png",
+    "description": "Månedlig prissætning "
+   },
+   "productPriceUpdateInterval": {
+    "name": "Hver måned"
+   },
+   "private1": true,
+   "business": false,
+   "billingType": "flex",
+   "fixBilling": false,
+   "flexBilling": true,
+   "offeredService": "Nej",
+   "orderUrl": "https://beof.dk/vores-el/bliv-kunde/bestil-el/?product=358",
+   "readmoreUrl": "https://beof.dk/vores-el/bliv-kunde/",
+   "branding": {
+    "brandings": []
+   },
+   "climate": {
+    "indication": 0,
+    "energySources": {
+     "Generel_deklaration": 1.0
+    },
+    "extraClimateActionDescription": "",
+    "sustainableEnergyLevel": 0.12
+   },
+   "service": {
+    "indication": 0,
+    "categories": []
+   },
+   "productInformation": {
+    "subscriptionBased": "Ja",
+    "binding": "Nej",
+    "priceTypeName": "Fast",
+    "priceUpdateIntervalName": "Hver måned"
+   },
+   "deliveryStart": "7 hverdage/arbejdsdage",
+   "deliveryEnd": "Ingen slutdato",
+   "deliveryPeriodDays": 180,
+   "totalDeliveryPeriodDays": 180,
+   "totalDeliveryPeriodDaysFromTommorow": 180,
+   "bindingPeriod": "0 mdr.",
+   "termination": "Nej",
+   "numberOfPayments": 12,
+   "paymentDescription": "Månedsafregning ud fra forbrug ",
+   "paymentType": "Bagudbetalt",
+   "paymentMethods": [
+    {
+     "paymentMethod": 1,
+     "name": "Betalingsservice",
+     "paymentMethodFee": 7.5
+    },
+    {
+     "paymentMethod": 2,
+     "name": "Girokort",
+     "paymentMethodFee": 55.0
+    },
+    {
+     "paymentMethod": 3,
+     "name": "Bankoverførsel",
+     "paymentMethodFee": 0.0
+    },
+    {
+     "paymentMethod": -1,
+     "name": "Betalingskort 0 kr."
+    },
+    {
+     "paymentMethod": -1,
+     "name": "MobilePay 0 kr."
+    }
+   ],
+   "deposit": 0.0,
+   "fees": [],
+   "feeV1": 0.0,
+   "feeV2": 0.0,
+   "otherFees": [],
+   "productPrices": [
+    {
+     "subscription": 16.0,
+     "containsNetworkTariff": false,
+     "additionalNordPoolSpot": false,
+     "validFrom": "2026-12-01",
+     "validTo": "2026-12-31",
+     "lastUpdate": "2026-12-01",
+     "matrix": [
+      {
+       "hoursFrom": 0,
+       "hoursTo": 24,
+       "volumeFrom": 0,
+       "volumeTo": 999999,
+       "amount": 199.0,
+       "monday": false,
+       "tuesday": false,
+       "wednesday": false,
+       "thursday": false,
+       "friday": false,
+       "saturday": false,
+       "sunday": false
+      }
+     ],
+     "otherDays": []
+    }
+   ],
+   "introOffer": false,
+   "feeLink": "https://beof.dk/vores-el/priser-og-gebyrer/",
+   "firstTimeDiscount": 0.0,
+   "paymentTypePrice": 0.0
+  }
+ ],
+ "productsWithNoPrice": []
+}
