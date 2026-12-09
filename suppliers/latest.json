@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "source": "Kilde: elpris.dk (Forsyningstilsynet)",
- "fetchedAt": "2026-12-08T18:34:30Z",
+ "fetchedAt": "2026-12-09T21:08:34Z",
  "suppliers": [
   {
    "id": "4112",
@@ -562,28 +562,28 @@
     {
      "id": "201",
      "name": "Saml Flex El",
-     "lastUpdate": "2026-12-07",
+     "lastUpdate": "2026-12-09",
      "allGridCompanies": true,
      "schedules": [
       {
        "validFrom": "2026-10-01",
        "validTo": "2027-01-01",
        "hourlyExclVAT": [0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05],
-       "subscriptionExclVAT": 0.0
+       "subscriptionExclVAT": 16.0
       }
      ]
     },
     {
      "id": "312",
      "name": "Saml Flex El Klima",
-     "lastUpdate": "2026-12-02",
+     "lastUpdate": "2026-12-09",
      "allGridCompanies": true,
      "schedules": [
       {
        "validFrom": "2026-10-01",
        "validTo": "2027-01-01",
        "hourlyExclVAT": [0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12],
-       "subscriptionExclVAT": 0.0
+       "subscriptionExclVAT": 16.0
       }
      ]
     }
@@ -1679,6 +1679,20 @@
      ]
     },
     {
+     "id": "792",
+     "name": "Flex Forud",
+     "lastUpdate": "2026-12-09",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-12-01",
+       "validTo": "2027-12-02",
+       "hourlyExclVAT": [0.008, 0.008, 0.008, 0.008, 0.008, 0.008, 0.008, 0.008, 0.008, 0.008, 0.008, 0.008, 0.008, 0.008, 0.008, 0.008, 0.008, 0.008, 0.008, 0.008, 0.008, 0.008, 0.008, 0.008],
+       "subscriptionExclVAT": 8.0
+      }
+     ]
+    },
+    {
      "id": "641",
      "name": "FLEX+",
      "lastUpdate": "2026-10-20",
@@ -1702,6 +1716,20 @@
        "validFrom": "2025-11-01",
        "validTo": "2028-12-02",
        "hourlyExclVAT": [0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04],
+       "subscriptionExclVAT": 0.0
+      }
+     ]
+    },
+    {
+     "id": "791",
+     "name": "Spot Forud",
+     "lastUpdate": "2026-12-09",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-12-01",
+       "validTo": "2027-12-02",
+       "hourlyExclVAT": [0.035, 0.035, 0.035, 0.035, 0.035, 0.035, 0.035, 0.035, 0.035, 0.035, 0.035, 0.035, 0.035, 0.035, 0.035, 0.035, 0.035, 0.035, 0.035, 0.035, 0.035, 0.035, 0.035, 0.035],
        "subscriptionExclVAT": 0.0
       }
      ]
@@ -2117,13 +2145,13 @@
     {
      "id": "7100",
      "name": "Flex",
-     "lastUpdate": "2025-09-26",
+     "lastUpdate": "2026-12-09",
      "allGridCompanies": true,
      "schedules": [
       {
-       "validFrom": "2025-05-02",
+       "validFrom": "2026-12-09",
        "validTo": "2027-01-01",
-       "hourlyExclVAT": [0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1],
+       "hourlyExclVAT": [0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08],
        "subscriptionExclVAT": 8.33
       }
      ]
@@ -2131,13 +2159,13 @@
     {
      "id": "513",
      "name": "Flex Kampagne",
-     "lastUpdate": "2026-01-15",
+     "lastUpdate": "2026-12-09",
      "allGridCompanies": true,
      "schedules": [
       {
-       "validFrom": "2026-01-01",
+       "validFrom": "2026-12-09",
        "validTo": "2027-01-01",
-       "hourlyExclVAT": [0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1],
+       "hourlyExclVAT": [0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08],
        "subscriptionExclVAT": 0.0
       }
      ]
