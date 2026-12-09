@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "Kilde: Energinet (www.energidataservice.dk)",
-  "fetchedAt": "2026-12-08T20:47:37Z",
+  "fetchedAt": "2026-12-09T23:39:55Z",
   "schedulesByGLN": {
     "5790000392261": [
       {
@@ -960,7 +960,7 @@
       },
       {
         "validFrom": "2027-04-01",
-        "validTo": "2027-06-06",
+        "validTo": "2027-06-07",
         "hourlyExclVAT": [
           0.123319,
           0.123319,
@@ -1052,7 +1052,7 @@
       },
       {
         "validFrom": "2027-04-01",
-        "validTo": "2027-06-06",
+        "validTo": "2027-06-07",
         "hourlyExclVAT": [
           0.115933,
           0.115933,
