@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "source": "Kilde: elpris.dk (Forsyningstilsynet)",
- "fetchedAt": "2026-12-09T21:08:34Z",
+ "fetchedAt": "2026-12-10T20:13:45Z",
  "suppliers": [
   {
    "id": "4112",
@@ -1152,19 +1152,6 @@
    "id": "4124",
    "name": "GEV",
    "products": [
-    {
-     "id": "465",
-     "name": "GEVSPOT",
-     "lastUpdate": "2025-09-29",
-     "allGridCompanies": true,
-     "schedules": [
-      {
-       "validFrom": "2025-01-01",
-       "hourlyExclVAT": [0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067, 0.1067],
-       "subscriptionExclVAT": 14.0
-      }
-     ]
-    },
     {
      "id": "466",
      "name": "GEVSPOT INTRO",
@@ -2474,28 +2461,28 @@
     {
      "id": "684",
      "name": "Øspot",
-     "lastUpdate": "2026-02-04",
+     "lastUpdate": "2026-12-10",
      "allGridCompanies": true,
      "schedules": [
       {
-       "validFrom": "2026-02-01",
+       "validFrom": "2026-12-09",
        "validTo": "2027-01-01",
-       "hourlyExclVAT": [0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05],
-       "subscriptionExclVAT": 19.0
+       "hourlyExclVAT": [0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04],
+       "subscriptionExclVAT": 15.2
       }
      ]
     },
     {
      "id": "685",
      "name": "Øspot VE",
-     "lastUpdate": "2026-02-04",
+     "lastUpdate": "2026-12-10",
      "allGridCompanies": true,
      "schedules": [
       {
        "validFrom": "2026-02-01",
        "validTo": "2027-01-01",
        "hourlyExclVAT": [0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085, 0.085],
-       "subscriptionExclVAT": 19.0
+       "subscriptionExclVAT": 15.2
       }
      ]
     }
