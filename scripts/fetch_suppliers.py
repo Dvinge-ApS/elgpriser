@@ -23,14 +23,24 @@ every grid company is stored once with `allGridCompanies: true`; otherwise it li
 whose dates differ between grid companies (EWII in DK1 and DK2) appears once per version, with disjoint GLNs, under
 the same id.
 
-Never overwrites good data with bad: too few suppliers or products, a grid company without any product for today, or
-an implausible value -> exit non-zero, existing file untouched. If only `fetchedAt` would change, the file is left
-alone so the Git history only records real changes.
+Year-end carry-forward: elpris.dk only shows a product's current price period, and suppliers often publish the next
+one late (on 2026-12-10, 54 of 145 products ended 31 Dec). A product that was in the previous published file (read
+from --previous, by default the output file) but has no usable price on elpris.dk today is kept for
+CARRY_FORWARD_DAYS after its last schedule's `validTo`, per (supplier, product, grid company), unchanged: same
+schedules, same `validTo`, same `lastUpdate`. The app then keeps showing the last reported tillæg (its schedule lookup
+falls back to the latest one that started) instead of losing the household's choice. A fresh price from elpris.dk
+replaces it at once; open-ended products that vanish are not carried. Carried products are logged.
+
+Never overwrites good data with bad: too few suppliers or products, a grid company without any product for today, an
+implausible value, or more than MAX_DROP_RATIO of the previous file's suppliers or products gone -> exit non-zero,
+existing file untouched. If only `fetchedAt` would change, the file is left alone so the Git history only records real
+changes.
 
 Standard library only.
 
     python3 scripts/fetch_suppliers.py                        # fetch from elpris.dk, update suppliers/latest.json
     python3 scripts/fetch_suppliers.py --input-dir saved/     # use saved static.json + products_<area>.json
+    python3 scripts/fetch_suppliers.py --previous old.json    # carry forward from (and guard against) another file
 """
 
 from __future__ import annotations
@@ -66,6 +76,8 @@ OPEN_ENDED_FROM = dt.date(2099, 1, 1)
 MIN_SUPPLIERS = 20
 MIN_PRODUCTS = 50
 REQUEST_DELAY_SECONDS = 1.0
+CARRY_FORWARD_DAYS = 30  # keep a product this long after its last validTo while elpris.dk has no newer price
+MAX_DROP_RATIO = 0.15  # more suppliers or products than this gone since the previous file -> don't publish
 
 DAYS = ("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
 WEEKDAYS, WEEKEND = range(0, 5), range(5, 7)
@@ -337,6 +349,82 @@ def entries_by_gln(sources: dict[str, list[dict]], area_map: dict[str, str], tod
     return result
 
 
+# --- Carry-forward from the previous file ----------------------------------------------------------------------
+
+
+def load_previous(path: Path, required: bool) -> dict | None:
+    """The previously published document, or None when there is none to use. A missing or unreadable default file
+    (first run) is fine; an explicit --previous that can't be read is an error."""
+    try:
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        if doc.get("schemaVersion") != SCHEMA_VERSION or not isinstance(doc.get("suppliers"), list):
+            raise ValueError("not a schemaVersion 1 suppliers file")
+        previous_entries(doc, set())  # parses every product, so a bad file fails here and not halfway
+        return doc
+    except (OSError, ValueError, KeyError, TypeError, AttributeError) as e:
+        if required:
+            raise ValidationError(f"--previous {path}: {e}") from e
+        print(f"No previous file to carry forward from ({path}: {e})", file=sys.stderr)
+        return None
+
+
+def parse_schedule(s: dict) -> dict:
+    """A published schedule back in entries_by_gln's shape (the inverse of schedule_json)."""
+    hourly = s["hourlyExclVAT"]
+    if not isinstance(hourly, list) or len(hourly) != 24 or not all(is_number(r) for r in hourly):
+        raise ValueError(f"bad hourlyExclVAT from {s.get('validFrom')}")
+    if not is_number(s["subscriptionExclVAT"]):
+        raise ValueError(f"bad subscriptionExclVAT from {s.get('validFrom')}")
+    return {"validFrom": dt.date.fromisoformat(s["validFrom"]),
+            "validTo": dt.date.fromisoformat(s["validTo"]) if "validTo" in s else None,
+            "dayType": s.get("dayType"), "hourly": hourly, "subscription": s["subscriptionExclVAT"]}
+
+
+def previous_entries(doc: dict, all_glns: set[str]) -> dict[str, list[dict]]:
+    """{gln: entries} from a published document, one entry per (supplier, product, grid company)."""
+    result: dict[str, list[dict]] = {}
+    for supplier in doc["suppliers"]:
+        for p in supplier["products"]:
+            glns = all_glns if p["allGridCompanies"] else set(p.get("gridCompanyGLNs", [])) & all_glns
+            entry = {"supplierId": str(supplier["id"]), "supplierName": supplier["name"], "id": str(p["id"]),
+                     "name": p["name"], "lastUpdate": parse_date(p.get("lastUpdate")),
+                     "schedules": [parse_schedule(s) for s in p["schedules"]]}
+            if not entry["schedules"]:
+                raise ValueError(f"{supplier['name']} / {p['name']}: no schedules")
+            for gln in glns:
+                result.setdefault(gln, []).append(entry)
+    return result
+
+
+def grace_end(schedules: list[dict]) -> dt.date | None:
+    """The first day a product without a newer price is no longer carried, or None if it ends open."""
+    if any(s["validTo"] is None for s in schedules):
+        return None
+    return max(s["validTo"] for s in schedules) + dt.timedelta(days=CARRY_FORWARD_DAYS)
+
+
+def carry_forward(by_gln: dict[str, list[dict]], previous: dict, all_glns: set[str], today: dt.date) -> list[str]:
+    """Adds to `by_gln` every (supplier, product, grid company) of the previous file that elpris.dk no longer prices
+    from today (ended, or moved to productsWithNoPrice), while today is before its grace end. A fresh entry with the
+    same id, or the same supplier and name, wins. Returns 'Supplier / Product' for the log."""
+    carried: set[str] = set()
+    for gln, old_entries in previous_entries(previous, all_glns).items():
+        fresh = by_gln.setdefault(gln, [])
+        ids = {(e["supplierId"], e["id"]) for e in fresh}
+        names = {(e["supplierId"], e["name"].casefold()) for e in fresh}
+        for old in old_entries:
+            if (old["supplierId"], old["id"]) in ids or (old["supplierId"], old["name"].casefold()) in names:
+                continue
+            end = grace_end(old["schedules"])
+            if end is None or today >= end:
+                continue
+            fresh.append(old)
+            ids.add((old["supplierId"], old["id"]))
+            names.add((old["supplierId"], old["name"].casefold()))
+            carried.add(f"{old['supplierName']} / {old['name']}")
+    return sorted(carried, key=sort_key)
+
+
 # --- Output ----------------------------------------------------------------------------------------------------
 
 
@@ -392,14 +480,20 @@ def document(suppliers: list[dict], fetched_at: str) -> dict:
     return {"schemaVersion": SCHEMA_VERSION, "source": SOURCE, "fetchedAt": fetched_at, "suppliers": suppliers}
 
 
-def json_covers(schedule: dict, day: dt.date) -> bool:
+def json_in_grace(schedule: dict, day: dt.date) -> bool:
+    """Covers `day`, or ended less than CARRY_FORWARD_DAYS before it (a carried-forward product still counts)."""
     start = dt.date.fromisoformat(schedule["validFrom"])
     end = dt.date.fromisoformat(schedule["validTo"]) if "validTo" in schedule else None
-    return start <= day and (end is None or day < end)
+    return start <= day and (end is None or day < end + dt.timedelta(days=CARRY_FORWARD_DAYS))
+
+
+def product_count(doc: dict) -> int:
+    return sum(len(s["products"]) for s in doc["suppliers"])
 
 
 def validate(doc: dict, all_glns: set[str], today: dt.date,
-             min_suppliers: int = MIN_SUPPLIERS, min_products: int = MIN_PRODUCTS) -> None:
+             min_suppliers: int = MIN_SUPPLIERS, min_products: int = MIN_PRODUCTS,
+             previous: dict | None = None) -> None:
     problems = []
     offered: set[str] = set()
     current_products = 0
@@ -428,7 +522,7 @@ def validate(doc: dict, all_glns: set[str], today: dt.date,
                     problems.append(f"{where}: rate outside 0–{MAX_RATE} kr/kWh from {s['validFrom']}")
                 if not is_number(s["subscriptionExclVAT"]) or not 0 <= s["subscriptionExclVAT"] <= MAX_SUBSCRIPTION:
                     problems.append(f"{where}: subscription {s['subscriptionExclVAT']!r}")
-            if any(json_covers(s, today) for s in p["schedules"]):
+            if any(json_in_grace(s, today) for s in p["schedules"]):
                 current_products += 1
                 supplier_current = True
                 offered |= glns
@@ -439,6 +533,14 @@ def validate(doc: dict, all_glns: set[str], today: dt.date,
         problems.append(f"only {current_products} products for {today} (need {min_products})")
     if all_glns - offered:
         problems.append(f"no product for {today} in grid companies {sorted(all_glns - offered)}")
+    if previous is not None:
+        floor = 1.0 - MAX_DROP_RATIO
+        before, after = len(previous["suppliers"]), len(doc["suppliers"])
+        if after < before * floor:
+            problems.append(f"{after} suppliers, {before} in the previous file (more than {MAX_DROP_RATIO:.0%} gone)")
+        before, after = product_count(previous), product_count(doc)
+        if after < before * floor:
+            problems.append(f"{after} products, {before} in the previous file (more than {MAX_DROP_RATIO:.0%} gone)")
     if problems:
         raise ValidationError("; ".join(problems))
 
@@ -477,6 +579,8 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--input-dir", type=Path, help="saved static.json and products_<area>.json (no requests)")
     parser.add_argument("--output", type=Path, default=OUTPUT)
+    parser.add_argument("--previous", type=Path,
+                        help="published file to carry forward from and guard drops against (default: --output)")
     parser.add_argument("--grid-area-map", type=Path, default=GRID_AREA_MAP)
     parser.add_argument("--today", type=dt.date.fromisoformat, help="Danish date to validate against (tests)")
     parser.add_argument("--min-suppliers", type=int, default=MIN_SUPPLIERS, help=argparse.SUPPRESS)
@@ -489,16 +593,22 @@ def main(argv: list[str] | None = None) -> int:
     try:
         area_map = load_grid_area_map(args.grid_area_map)
         all_glns = set(area_map.values())
+        previous = load_previous(args.previous or args.output, required=args.previous is not None)
         sources = load_sources(args.input_dir, area_map)
         dropped: set[str] = set()
-        doc = document(build_suppliers(entries_by_gln(sources, area_map, today, dropped), all_glns), fetched_at)
-        validate(doc, all_glns, today, args.min_suppliers, args.min_products)
+        by_gln = entries_by_gln(sources, area_map, today, dropped)
+        carried = carry_forward(by_gln, previous, all_glns, today) if previous is not None else []
+        doc = document(build_suppliers(by_gln, all_glns), fetched_at)
+        validate(doc, all_glns, today, args.min_suppliers, args.min_products, previous)
     except (ValidationError, RuntimeError, KeyError, TypeError, ValueError, OSError) as e:
         print(f"Not published, {args.output} left as it was: {e}", file=sys.stderr)
         return 1
     if dropped:
         print(f"Left out (no usable price from {today}: outside 0–{MAX_RATE} kr/kWh, incomplete, ambiguous or "
               f"ended): {'; '.join(sorted(dropped))}", file=sys.stderr)
+    if carried:
+        print(f"Carried forward from the previous file ({len(carried)}, no newer price on elpris.dk yet, kept until "
+              f"{CARRY_FORWARD_DAYS} days after their validTo): {'; '.join(carried)}", file=sys.stderr)
     changed = write_if_changed(args.output, doc)
     products = sum(len(s["products"]) for s in doc["suppliers"])
     print(f"{len(sources)} grid areas read, {len(doc['suppliers'])} suppliers, {products} products from {today}: "

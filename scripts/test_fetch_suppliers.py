@@ -5,7 +5,9 @@ periods are built here in elpris.dk's shape.
     python3 -m unittest discover -s scripts -v
 """
 
+import contextlib
 import datetime as dt
+import io
 import json
 import shutil
 import sys
@@ -301,6 +303,147 @@ class MainTests(unittest.TestCase):
         (data / "products_791.json").write_text("{not json")
         self.assertEqual(self.run_main(input_dir=data), 1)
         self.assertFalse(self.output.exists())
+
+
+FILLERS = [f"Elhandel {name}" for name in ("Alfa", "Beta", "Gamma", "Delta", "Epsilon", "Zeta", "Eta", "Theta", "Iota",
+                                           "Kappa", "Lambda", "My", "Ny", "Xi", "Omikron")]
+
+
+class CarryForwardTests(unittest.TestCase):
+    """The 1 Jan 2027 cliff (elpris#165): 54 products end 31 Dec 2026 on elpris.dk, which only lists the current
+    period. Andel Energi FlexEnergi stays in products[] with its ended period, OK moves to productsWithNoPrice[], and
+    EWII Basis El ends 1 Jan 2027 (last day) in DK2 but runs to 31 May 2028 in DK1."""
+
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, self.tmp)
+        self.map = self.tmp / "map.json"
+        self.map.write_text(json.dumps({"schemaVersion": 1, "gridAreas": FIXTURE_MAP}))
+        self.output = self.tmp / "suppliers" / "latest.json"
+        self.inputs = 0
+        # Published on 20 Dec 2026 from the December listing: the previous file for every run below.
+        self.assertEqual(self.run_main(self.listing(), dt.date(2026, 12, 20)), 0)
+        self.december = self.output.read_text(encoding="utf-8")
+
+    def listing(self, andel=True, ok=True, ok_without_price=False, andel_2027=False, ok_new_id=False, fillers=FILLERS):
+        """products_<area>.json for 131, 344 (N1) and 791 (Radius)."""
+        ended = [matrix_row(0, 24, 5.0)]
+        fillers = [product(str(9000 + i), "Spot", [period([matrix_row(0, 24, 3.0)], "2025-01-01", "2099-12-31")],
+                           supplier_id=9000 + i, supplier=name) for i, name in enumerate(fillers)]
+        andel_periods = [period(ended, "2026-01-01", "2026-12-31")]
+        if andel_2027:
+            andel_periods.append(period([matrix_row(0, 24, 6.0)], "2027-01-01", "2027-12-31", lastUpdate="2026-12-30"))
+        ok_product = product("601", "OK Lavt Forbrug",
+                             [period(ended, "2026-01-01", "2026-12-31", subscription=19.2)], 200, "OK")
+        if ok_new_id:  # the 2027 price comes as a new product under the same name
+            ok_product = product("602", "OK Lavt Forbrug",
+                                 [period(ended, "2027-01-01", "2027-12-31", subscription=19.2)], 200, "OK")
+        common = list(fillers)
+        if andel:
+            common.append(product("501", "FlexEnergi", andel_periods, 100, "AndelEnergi"))
+        if ok and not ok_without_price:
+            common.append(ok_product)
+        dk1 = product("701", "Basis El", [period([matrix_row(0, 24, 13.2)], "2026-01-01", "2028-05-31")])
+        dk2 = product("701", "Basis El", [period([matrix_row(0, 24, 13.2)], "2026-01-01", "2027-01-01")])
+        data = self.tmp / f"in{self.inputs}"
+        self.inputs += 1
+        data.mkdir()
+        shutil.copy(FIXTURES / "static.json", data / "static.json")
+        for area, ewii in (("131", dk1), ("344", dk1), ("791", dk2)):
+            doc = {"distributionAreaGridArea": area, "products": common + [ewii],
+                   "productsWithNoPrice": [ok_product] if ok_without_price else []}
+            (data / f"products_{area}.json").write_text(json.dumps(doc))
+        return data
+
+    def run_main(self, input_dir, today, *extra):
+        err = io.StringIO()
+        with contextlib.redirect_stderr(err):
+            code = fs.main(["--input-dir", str(input_dir), "--output", str(self.output), "--grid-area-map",
+                            str(self.map), "--today", today.isoformat(), "--min-suppliers", "3", "--min-products", "5",
+                            *extra])
+        self.stderr = err.getvalue()
+        return code
+
+    def published(self):
+        return json.loads(self.output.read_text(encoding="utf-8"))
+
+    def test_new_years_day_carries_ended_products_forward_unchanged(self):
+        january = self.listing(ok_without_price=True)
+        self.assertEqual(self.run_main(january, dt.date(2027, 1, 1)), 0)
+        doc = self.published()
+        [andel] = find(doc, "Andel Energi", "FlexEnergi")
+        [ok] = find(doc, "OK", "OK Lavt Forbrug")
+        for p in (andel, ok):
+            self.assertEqual([s["validTo"] for s in p["schedules"]], ["2027-01-01"])
+            self.assertEqual(p["lastUpdate"], "2026-08-18")
+            self.assertTrue(p["allGridCompanies"])
+        self.assertEqual(andel["schedules"][0]["hourlyExclVAT"], [0.05] * 24)
+        self.assertEqual(ok["schedules"][0]["subscriptionExclVAT"], 19.2)
+        self.assertIn("Carried forward from the previous file (2", self.stderr)
+        self.assertIn("Andel Energi / FlexEnergi; OK / OK Lavt Forbrug", self.stderr)
+        self.assertEqual(doc["suppliers"], json.loads(self.december)["suppliers"])  # nothing to publish
+        self.assertEqual(doc["schemaVersion"], 1)
+
+    def test_carries_forward_per_grid_company(self):
+        """2 Jan 2027: EWII Basis El's DK2 version has ended, its DK1 version is fresh. Only DK2 is carried."""
+        self.assertEqual(self.run_main(self.listing(), dt.date(2027, 1, 2)), 0)
+        versions = {tuple(p["gridCompanyGLNs"]): p for p in find(self.published(), "EWII", "Basis El")}
+        self.assertEqual(set(versions), {(N1,), (RADIUS,)})
+        self.assertEqual(versions[(RADIUS,)]["schedules"][0]["validTo"], "2027-01-02")
+        self.assertEqual(versions[(N1,)]["schedules"][0]["validTo"], "2028-06-01")
+        self.assertIn("EWII / Basis El", self.stderr)
+
+    def test_retired_thirty_days_after_validto(self):
+        january = self.listing(ok=False)
+        self.assertEqual(self.run_main(january, dt.date(2027, 1, 30)), 0)  # day 29 after validTo 2027-01-01
+        self.assertEqual(len(find(self.published(), "OK", "OK Lavt Forbrug")), 1)
+        self.assertEqual(self.run_main(january, dt.date(2027, 1, 31)), 0)  # day 30: retired
+        doc = self.published()
+        self.assertEqual(find(doc, "OK", "OK Lavt Forbrug"), [])
+        self.assertEqual(find(doc, "Andel Energi", "FlexEnergi"), [])
+        self.assertEqual(len(find(doc, "EWII", "Basis El")), 2)  # DK2 ended 2027-01-02: carried until 1 Feb
+        self.assertNotIn("Andel Energi", self.stderr)
+        self.assertEqual(self.run_main(january, dt.date(2027, 2, 1)), 0)
+        self.assertEqual(len(find(self.published(), "EWII", "Basis El")), 1)
+
+    def test_a_fresh_price_replaces_the_carried_one(self):
+        january = self.listing(andel_2027=True, ok_new_id=True)
+        self.assertEqual(self.run_main(january, dt.date(2027, 1, 1)), 0)
+        doc = self.published()
+        [andel] = find(doc, "Andel Energi", "FlexEnergi")
+        self.assertEqual(andel["schedules"], [{"validFrom": "2027-01-01", "validTo": "2028-01-01",
+                                               "hourlyExclVAT": [0.06] * 24, "subscriptionExclVAT": 0.0}])
+        self.assertEqual(andel["lastUpdate"], "2026-12-30")
+        [ok] = find(doc, "OK", "OK Lavt Forbrug")  # a new id under the same name: the old one is not kept beside it
+        self.assertEqual(ok["id"], "602")
+        self.assertNotIn("Carried forward", self.stderr)
+
+    def test_open_ended_products_that_vanish_are_not_carried_and_a_big_drop_is_not_published(self):
+        """Three of 18 suppliers (open-ended, so no grace) gone at once: more than 15 %."""
+        self.assertEqual(self.run_main(self.listing(fillers=FILLERS[3:]), dt.date(2026, 12, 21)), 1)
+        self.assertIn("15 suppliers, 18 in the previous file", self.stderr)
+        self.assertEqual(self.output.read_text(encoding="utf-8"), self.december)
+        self.assertEqual(self.run_main(self.listing(fillers=FILLERS[2:]), dt.date(2026, 12, 21)), 0)  # 2 of 18
+        self.assertEqual(len(self.published()["suppliers"]), 16)
+
+    def test_a_big_product_drop_is_not_published(self):
+        doc = json.loads(self.december)
+        previous = json.loads(self.december)
+        for supplier in previous["suppliers"]:  # the same suppliers, twice the products
+            supplier["products"] *= 2
+        with self.assertRaisesRegex(fs.ValidationError, r"19 products, 38 in the previous file"):
+            fs.validate(doc, set(FIXTURE_MAP.values()), dt.date(2026, 12, 21), 3, 5, previous)
+        fs.validate(doc, set(FIXTURE_MAP.values()), dt.date(2026, 12, 21), 3, 5, json.loads(self.december))
+
+    def test_previous_flag(self):
+        other = self.tmp / "previous.json"
+        other.write_text(self.december)
+        self.output.unlink()
+        self.assertEqual(self.run_main(self.listing(ok=False), dt.date(2027, 1, 1), "--previous", str(other)), 0)
+        self.assertEqual(len(find(self.published(), "OK", "OK Lavt Forbrug")), 1)
+        self.output.write_text("good\n")
+        self.assertEqual(self.run_main(self.listing(), dt.date(2027, 1, 1), "--previous", str(self.tmp / "nope")), 1)
+        self.assertEqual(self.output.read_text(), "good\n")
 
 
 if __name__ == "__main__":
