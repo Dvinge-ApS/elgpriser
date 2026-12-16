@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "source": "Kilde: elpris.dk (Forsyningstilsynet)",
- "fetchedAt": "2026-12-13T21:43:23Z",
+ "fetchedAt": "2026-12-16T02:23:26Z",
  "suppliers": [
   {
    "id": "4112",
@@ -2264,6 +2264,20 @@
    "id": "120",
    "name": "Ungstrom",
    "products": [
+    {
+     "id": "794",
+     "name": "Ungstrøm Variabel",
+     "lastUpdate": "2026-12-15",
+     "allGridCompanies": true,
+     "schedules": [
+      {
+       "validFrom": "2026-12-14",
+       "validTo": "2028-02-01",
+       "hourlyExclVAT": [0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152, 0.152],
+       "subscriptionExclVAT": 15.2
+      }
+     ]
+    },
     {
      "id": "661",
      "name": "Variabel",
