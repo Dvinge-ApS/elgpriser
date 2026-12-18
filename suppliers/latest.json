@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "source": "Kilde: elpris.dk (Forsyningstilsynet)",
- "fetchedAt": "2026-12-16T02:23:26Z",
+ "fetchedAt": "2026-12-18T12:51:38Z",
  "suppliers": [
   {
    "id": "4112",
@@ -182,14 +182,14 @@
     {
      "id": "395",
      "name": "Variabel Garanti",
-     "lastUpdate": "2026-12-02",
+     "lastUpdate": "2026-12-18",
      "allGridCompanies": true,
      "schedules": [
       {
        "validFrom": "2025-12-12",
        "validTo": "2027-01-01",
        "hourlyExclVAT": [0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232, 0.232],
-       "subscriptionExclVAT": 23.2
+       "subscriptionExclVAT": 0.0
       }
      ]
     },
