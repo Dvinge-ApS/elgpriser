@@ -1,5 +1,6 @@
 # Publishes prices/latest.json (DK1 + DK2 day-ahead spot prices, today and tomorrow, from Energinet's DayAheadPrices).
-# Free: GitHub-hosted runner, Python standard library, the default token. No secrets.
+# Free: GitHub-hosted runner, Python standard library, the default token. One secret: the elgpriser.dk deploy hook
+# (scripts/redeploy_site.sh, run only when the data changed).
 # The script makes no request when the file already has today and tomorrow, so most runs cost Energinet nothing:
 # in practice one call after midnight and one or two once tomorrow's prices are out (~13:00 Danish time).
 name: Update prices
@@ -36,6 +37,8 @@ jobs:
         run: python3 scripts/fetch_prices.py
 
       - name: Commit if the prices changed
+        env:
+          DEPLOY_HOOK: ${{ secrets.ELGPRISER_DK_DEPLOY_HOOK }}
         run: |
           if git diff --quiet -- prices/ && [ -z "$(git ls-files --others --exclude-standard prices/)" ]; then
             echo "Prices unchanged."
@@ -47,3 +50,4 @@ jobs:
           git commit -m "Update spot prices from Energinet DayAheadPrices"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
+          scripts/redeploy_site.sh prices/latest.json

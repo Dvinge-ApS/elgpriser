@@ -1,5 +1,6 @@
 # Publishes tariffs/latest.json (household grid tariffs from Energinet's DatahubPricelist) once a day.
-# Free: GitHub-hosted runner, Python standard library, the default token. No secrets.
+# Free: GitHub-hosted runner, Python standard library, the default token. One secret: the elgpriser.dk deploy hook
+# (scripts/redeploy_site.sh, run only when the data changed).
 name: Update tariffs
 
 on:
@@ -30,6 +31,8 @@ jobs:
         run: python3 scripts/fetch_tariffs.py
 
       - name: Commit if the tariffs changed
+        env:
+          DEPLOY_HOOK: ${{ secrets.ELGPRISER_DK_DEPLOY_HOOK }}
         run: |
           if git diff --quiet -- tariffs/ && [ -z "$(git ls-files --others --exclude-standard tariffs/)" ]; then
             echo "Tariffs unchanged."
@@ -41,3 +44,4 @@ jobs:
           git commit -m "Update grid tariffs from Energinet DatahubPricelist"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
+          scripts/redeploy_site.sh tariffs/latest.json
