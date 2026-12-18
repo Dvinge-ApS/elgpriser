@@ -1,5 +1,6 @@
 # Publishes suppliers/latest.json (household variable spot products and their tillæg, from elpris.dk) once a day.
-# Free: GitHub-hosted runner, Python standard library, the default token. No secrets.
+# Free: GitHub-hosted runner, Python standard library, the default token. One secret: the elgpriser.dk deploy hook
+# (scripts/redeploy_site.sh, run only when the data changed).
 # 35 sequential GETs to elpris.dk's static files (static.json + one products file per grid area), once a day.
 name: Update suppliers
 
@@ -31,6 +32,8 @@ jobs:
         run: python3 scripts/fetch_suppliers.py
 
       - name: Commit if the products changed
+        env:
+          DEPLOY_HOOK: ${{ secrets.ELGPRISER_DK_DEPLOY_HOOK }}
         run: |
           if git diff --quiet -- suppliers/ && [ -z "$(git ls-files --others --exclude-standard suppliers/)" ]; then
             echo "Suppliers unchanged."
@@ -42,3 +45,4 @@ jobs:
           git commit -m "Update supplier products from elpris.dk"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
+          scripts/redeploy_site.sh suppliers/latest.json
